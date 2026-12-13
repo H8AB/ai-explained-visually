@@ -7,3 +7,27 @@
 html[lang=zh-CN] .hero h1{max-width:none;font-size:clamp(30px,4.7vw,60px)}
 @media(max-width:735px){html[lang=zh-CN] .hero h1{font-size:clamp(32px,9.6vw,45px)}.hero>div{width:100%}}
 small.overdue,summary span.overdue{color:#994227;font-size:.88rem;line-height:1.55;font-weight:700;}
+/* Six seasons, with three paired columns per topic on large screens. */
+@media(min-width:761px) {
+ .seasons {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 18px}
+ .seasons a {line-height:1.5}
+ .path>b{grid-row:span 2;align-self:start}
+}
+@media(min-width:761px) and (max-width:965px) {
+ .seasons {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px) {
+ .path{display:block}.path a{display:flex;padding-top:9px}
+ .seasons{display:flex;align-items:start;flex-direction:column;gap:9px}
+}
+.story .morelinks{overflow-wrap:anywhere}
+.story .job{font-size:1rem}
+
+.quick{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:.89rem;color:var(--muted);margin:0 0 18px}
+.quick[hidden]{display:none}
+.quick button{padding:6px 12px;font-size:.88rem;border:1px solid #5c8781;background:transparent;color:#006460}
+.quick button[aria-pressed=true],.quick button:hover{background:#006460;color:white}
+.badge{font-size:.75rem;color:#00615e;letter-spacing:0}
+.season,#topics,#collection{scroll-margin-top:16px}
+@media(max-width:735px){.quick{gap:6px;margin-top:8px}.quick span{display:none}}
+@media print{.quick{display:none}}

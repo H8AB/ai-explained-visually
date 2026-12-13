@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books.
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure.
+Scene direction (not for printing): Camera over book packing line, inspector with defect records, damaged red books diverted to inspection bin, last scene exactly two battered parcels mistakenly pass together at end of conveyor. No extra numerals.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear large Heiti, include any Latin terms and numerals precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: 视频识别与工业质检
+Question: 一万件里只有十件坏了，机器能找出几件？
+Caption 1: 人工复查，确认有 10 件破损
+Caption 2: 机器找到了其中 8 件
+Caption 3: 还有 2 件被放行
+Takeaway: 先查清一共坏了多少。
+Disclosure: 虚构书店 · 教学示例

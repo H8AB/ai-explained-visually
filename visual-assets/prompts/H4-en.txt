@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books.
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure.
+Scene direction (not for printing): A single turquoise book with a single coral tag held behind counter, broken network to a phone, shopper taps again and the same coral ticket symbol connects to one record, final phone with the single check and one held book. Avoid any literal numbers.
+ALL visible text must use exactly the copy below, in polished English in a bold, legible sans serif. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: Confirming an automated action
+Question: Two taps. Two reservations?
+Caption 1: The hold worked. The reply got lost.
+Caption 2: Retry using the same request ID.
+Caption 3: The system returns the existing receipt.
+Takeaway: One request should mean one hold.
+Disclosure: Fictional shop · Worked example

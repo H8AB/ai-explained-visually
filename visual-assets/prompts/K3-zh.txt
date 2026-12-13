@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books.
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure.
+Scene direction (not for printing): A service desk receipt and a pile of envelopes, split into large closed teal pile and small red unresolved pile, accountant with calculator holding one resolved envelope. Only amounts in captions.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear large Heiti, include any Latin terms and numerals precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: AI 服务的单次成本
+Question: 办成一件事，平均花了多少钱？
+Caption 1: 100 次咨询共花 60 元
+Caption 2: 其中办成了 80 件
+Caption 3: 60 元除以 80，平均 0.75 元
+Takeaway: 没办成的也花了钱。
+Disclosure: 虚构书店 · 教学示例

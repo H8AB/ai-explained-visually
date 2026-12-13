@@ -1,92 +1,92 @@
 {
   "A0": {
     "title": "AI 产品的组成",
-    "status": "offline",
+    "status": "published",
     "prerequisites": []
   },
   "A1": {
     "title": "规则程序与机器学习",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "A0"
     ]
   },
   "A2": {
     "title": "搜索与路线规划",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "A1"
     ]
   },
   "A3": {
     "title": "排班与条件限制",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "A2"
     ]
   },
   "A4": {
     "title": "AI 自动化与人工复核",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "A3"
     ]
   },
   "A5": {
     "title": "AI 产品的能力边界",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "A4"
     ]
   },
   "B0": {
     "title": "销售记录与真实需求",
-    "status": "offline",
+    "status": "published",
     "prerequisites": []
   },
   "B1": {
     "title": "训练数据与标注",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "B0"
     ]
   },
   "B2": {
     "title": "抽样与选择偏差",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "B1"
     ]
   },
   "B3": {
     "title": "训练集与测试集",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "B2"
     ]
   },
   "B4": {
     "title": "数据授权与隐私",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "B3"
     ]
   },
   "B5": {
     "title": "行业统计与调查样本",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "B4"
     ]
   },
   "C0": {
     "title": "商品推荐与点击记录",
-    "status": "offline",
+    "status": "published",
     "prerequisites": []
   },
   "C1": {
     "title": "分类、数量预测与聚类",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "C0",
       "B0"
@@ -94,7 +94,7 @@
   },
   "C2": {
     "title": "预测误差与过拟合",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "C1",
       "B1"
@@ -102,21 +102,21 @@
   },
   "C3": {
     "title": "图书推荐的排序过程",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "C2"
     ]
   },
   "C4": {
     "title": "推荐系统的反馈循环",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "C3"
     ]
   },
   "C5": {
     "title": "推荐效果与对照实验",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "C4",
       "B2",
@@ -125,12 +125,12 @@
   },
   "D0": {
     "title": "图像识别与模型训练",
-    "status": "offline",
+    "status": "published",
     "prerequisites": []
   },
   "D1": {
     "title": "神经网络的层与权重",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "D0",
       "B1"
@@ -138,7 +138,7 @@
   },
   "D2": {
     "title": "损失函数与反向传播",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "D1",
       "C2"
@@ -146,7 +146,7 @@
   },
   "D3": {
     "title": "一次模型参数更新",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "D2",
       "C2"
@@ -154,14 +154,14 @@
   },
   "D4": {
     "title": "模型微调与蒸馏",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "D3"
     ]
   },
   "D5": {
     "title": "AI 模型的大小与运行速度",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "D4",
       "K1"
@@ -169,19 +169,19 @@
   },
   "E0": {
     "title": "语言模型与事实错误",
-    "status": "offline",
+    "status": "published",
     "prerequisites": []
   },
   "E1": {
     "title": "词元与上下文",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "E0"
     ]
   },
   "E2": {
     "title": "注意力机制与 Transformer",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "E1",
       "D1"
@@ -189,14 +189,14 @@
   },
   "E3": {
     "title": "语言模型的逐步生成",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "E2"
     ]
   },
   "E4": {
-    "title": "预训练、指令微调与偏好学习",
-    "status": "planned",
+    "title": "语言模型怎样学会回答",
+    "status": "published",
     "prerequisites": [
       "E3",
       "D2",
@@ -205,26 +205,26 @@
   },
   "E5": {
     "title": "模型升级与效果对比",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "E4"
     ]
   },
   "F0": {
     "title": "多模态 AI 的输入与输出",
-    "status": "offline",
+    "status": "published",
     "prerequisites": []
   },
   "F1": {
     "title": "图像像素、声音与视频帧",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "F0"
     ]
   },
   "F2": {
     "title": "图文匹配与向量表示",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "F1",
       "D1"
@@ -232,7 +232,7 @@
   },
   "F3": {
     "title": "扩散模型与图像生成",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "F2",
       "D2"
@@ -240,33 +240,33 @@
   },
   "F4": {
     "title": "实时语音与同声翻译",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "F3"
     ]
   },
   "F5": {
     "title": "视频识别与工业质检",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "F4"
     ]
   },
   "G0": {
     "title": "检索增强生成（RAG）",
-    "status": "offline",
+    "status": "published",
     "prerequisites": []
   },
   "G1": {
     "title": "关键词搜索与语义搜索",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "G0"
     ]
   },
   "G2": {
     "title": "文档切分与检索排序",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "G1",
       "F2"
@@ -274,7 +274,7 @@
   },
   "G3": {
     "title": "企业知识库问答",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "G2",
       "E1"
@@ -282,7 +282,7 @@
   },
   "G4": {
     "title": "知识库更新与访问权限",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "G3",
       "H1"
@@ -290,7 +290,7 @@
   },
   "G5": {
     "title": "检索与回答的分别评测",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "G4",
       "J1"
@@ -298,12 +298,12 @@
   },
   "H0": {
     "title": "AI 智能体与操作结果",
-    "status": "offline",
+    "status": "published",
     "prerequisites": []
   },
   "H1": {
     "title": "工具调用与操作权限",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "H0",
       "A1"
@@ -311,7 +311,7 @@
   },
   "H2": {
     "title": "任务规划与执行反馈",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "H1",
       "A2",
@@ -320,7 +320,7 @@
   },
   "H3": {
     "title": "AI 编程与代码审查",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "H2",
       "A1"
@@ -328,14 +328,14 @@
   },
   "H4": {
     "title": "自动化流程的确认与撤销",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "H3"
     ]
   },
   "H5": {
     "title": "智能体的实际工作表现",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "H4",
       "J3"
@@ -343,19 +343,19 @@
   },
   "I0": {
     "title": "机器人的感知与动作",
-    "status": "offline",
+    "status": "published",
     "prerequisites": []
   },
   "I1": {
     "title": "状态、行动与奖励",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "I0"
     ]
   },
   "I2": {
     "title": "强化学习与长期回报",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "I1",
       "A2"
@@ -363,40 +363,40 @@
   },
   "I3": {
     "title": "机器人的反馈控制",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "I2"
     ]
   },
   "I4": {
     "title": "仿真训练与真实环境",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "I3"
     ]
   },
   "I5": {
     "title": "机器人部署与人工分工",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "I4"
     ]
   },
   "J0": {
     "title": "准确率与漏检",
-    "status": "offline",
+    "status": "published",
     "prerequisites": []
   },
   "J1": {
     "title": "误报、漏报与判断标准",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "J0"
     ]
   },
   "J2": {
     "title": "概率与模型校准",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "J1",
       "B2"
@@ -404,7 +404,7 @@
   },
   "J3": {
     "title": "AI 问答的验收方法",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "J2",
       "G3",
@@ -413,14 +413,14 @@
   },
   "J4": {
     "title": "AI 使用中的隐私与公平",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "J3"
     ]
   },
   "J5": {
     "title": "AI 排行榜与真实效果",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "J4",
       "B3"
@@ -428,19 +428,19 @@
   },
   "K0": {
     "title": "本地 AI 与云端 AI",
-    "status": "offline",
+    "status": "published",
     "prerequisites": []
   },
   "K1": {
     "title": "算力、内存与显存",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "K0"
     ]
   },
   "K2": {
     "title": "模型推理与等待时间",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "K1",
       "E1",
@@ -449,14 +449,14 @@
   },
   "K3": {
     "title": "AI 服务的单次成本",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "K2"
     ]
   },
   "K4": {
     "title": "模型选择与服务切换",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "K3",
       "J3"
@@ -464,33 +464,33 @@
   },
   "K5": {
     "title": "AI 芯片与数据中心",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "K4"
     ]
   },
   "L0": {
     "title": "AI 产业分工",
-    "status": "offline",
+    "status": "published",
     "prerequisites": []
   },
   "L1": {
     "title": "开放模型与商业服务",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "L0"
     ]
   },
   "L2": {
     "title": "AI 与岗位分工",
-    "status": "offline",
+    "status": "published",
     "prerequisites": [
       "L1"
     ]
   },
   "L3": {
     "title": "AI 项目的投入与回报",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "L2",
       "K3"
@@ -498,7 +498,7 @@
   },
   "L4": {
     "title": "企业采购与供应商依赖",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "L3",
       "K4"
@@ -506,7 +506,7 @@
   },
   "L5": {
     "title": "AI 产业报告与就业判断",
-    "status": "planned",
+    "status": "published",
     "prerequisites": [
       "L4",
       "B5",

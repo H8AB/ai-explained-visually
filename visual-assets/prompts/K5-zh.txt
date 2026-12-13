@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books.
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure.
+Scene direction (not for printing): Manager reads finance report with coin symbol, engineer checks meter connected to server racks and cooling fans, compare workload tickets against meter time window. No invented meter numbers.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear large Heiti, include any Latin terms and numerals precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: AI 芯片与数据中心
+Question: 问一次 AI 用多少电，能从财报算出来吗？
+Caption 1: 财报里能查到业务收入
+Caption 2: 电表记录的是整段时间的用电
+Caption 3: 还要知道这段时间办了多少事
+Takeaway: 算一次耗电，先说清算了哪些设备。
+Disclosure: 虚构书店 · 教学示例

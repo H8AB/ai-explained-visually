@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books.
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure.
+Scene direction (not for printing): Bookshop clerk sees mostly identical software but two differently colored model cassettes underneath, twins of same test envelopes on two desks, supervisor weighs checks clock and coins. No extra labels.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear large Heiti, include any Latin terms and numerals precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: 模型升级与效果对比
+Question: 程序没改，AI 的回答怎么变了？
+Caption 1: 先查实际用的是哪个版本
+Caption 2: 让两个版本回答同一批问题
+Caption 3: 按同一标准比较质量、耗时和费用
+Takeaway: 换版本，先重做一遍老任务。
+Disclosure: 虚构书店 · 教学示例

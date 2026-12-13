@@ -25,9 +25,9 @@ plan=load('curriculum/original-blueprint.json')
 states=load('curriculum/status.json')
 seasons=load('curriculum/seasons.json')
 order=[i for s in seasons for i in s['order']]
-assert len(order)==36 and len(set(order))==36 and set(order)==set(lessons)
-assert [s['order'] for s in seasons]==[s['order'] for s in plan['seasons'][:3]]
-assert len(states)==72 and {k for k,v in states.items() if v['status']=='offline'}==set(order)
+assert len(order)==72 and len(set(order))==72 and set(order)==set(lessons)
+assert [s['order'] for s in seasons]==[s['order'] for s in plan['seasons']]
+assert len(states)==72 and {k for k,v in states.items() if v['status']=='published'}==set(order)
 units={u['id']:u for t in plan['tracks'] for u in t['units']}
 assert set(units)==set(states)
 for i,l in lessons.items():
@@ -62,7 +62,7 @@ for f in manifest:
     assert (int.from_bytes(hdr[16:20],'big'),int.from_bytes(hdr[20:24],'big'))==(f['width'],f['height'])==(1024,1536)
     thumb=DOCS/'thumbs'/lc/(i+'.jpg')
     assert thumb.read_bytes()[:2]==bytes.fromhex('ffd8')
-print('Verified 72 unique original images, 72 prompts and thumbnail files')
+print('Verified 144 unique original images, 144 prompts and thumbnail files')
 
 class Page(HTMLParser):
     def __init__(self,path):
@@ -96,11 +96,11 @@ for path,page in pages.items():
     for url in page.links:verify(path,url)
     if path.stem in lessons:
         assert {'image','text','evidence','mechanism','switch'}<=page.ids
-        assert ('demo' in page.ids)==(path.stem in {'J1','L1','D2','J2','I2','K2'})
+        assert ('demo' in page.ids)==(path.stem in {'J1','L1','D2','J2','I2','K2','K3','L3','K4','L4','C5','L5'})
         for ref in lessons[path.stem]['refs']:
             assert (industry.get(ref) or background[ref])['url'] in page.links
 for md in ROOT.rglob('*.md'):
-    if 'node_modules' in md.parts or 'work' in md.parts:continue
+    if {'node_modules','work','.git'} & set(md.parts):continue
     for url in re.findall(r'\]\(([^)\s]+)\)',md.read_text(encoding='utf8')):verify(md,url)
-print('Verified 74 HTML files, local destinations, fragments and lesson citations.')
+print('Verified 146 HTML files, local destinations, fragments and lesson citations.')
 print('All offline checks passed. External sites were not fetched.')

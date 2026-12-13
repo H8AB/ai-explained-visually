@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books.
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure.
+Scene direction (not for printing): One bookshop staff member with three app symbols showing a book, a parcel and a chat. Next a single phone app connected to multiple service clouds. Then interview with one shop owner with other stores outside the window. Keep the meaning visual. No text labels.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear large Heiti, include any Latin terms and numerals precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: 行业统计与调查样本
+Question: 有多少家企业在用 AI？
+Caption 1: 一家公司能做出好几个应用
+Caption 2: 一个应用能用上多种服务
+Caption 3: 访谈只问到了参加调查的企业
+Takeaway: 应用有多少，和企业有多少，是两个问题。
+Disclosure: 虚构书店 · 教学示例

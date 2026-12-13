@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books.
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure.
+Scene direction (not for printing): Same short-haired woman Lin with a red apron at sunrise and sunset, a bespectacled man Chen with a teal apron at midday, then unstaffed desk at noon and a concerned manager on a phone. No clocks, no schedule text.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear large Heiti, include any Latin terms and numerals precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: 排班与条件限制
+Question: 只有两名店员，三个班怎么排？
+Caption 1: 早班和晚班，小林都能上
+Caption 2: 小陈只能上中班
+Caption 3: 小陈请假，中班就空了
+Takeaway: 条件冲突，得先找人替班。
+Disclosure: 虚构书店 · 教学示例

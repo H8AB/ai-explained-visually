@@ -29,3 +29,25 @@ J2 expected / observed / gap in percentage points 40 / 0.6 / 20
 K2 short input 0.6 / 1.6
 K2 long input 1.6 / 2.6
 L2 before / after / minutes saved 135 / 75 / 60
+B3 absolute error 6
+C3 available choices and shortlist 3 / 2
+D3 second step and loss on another case -2.4 / 1.64 / 0.32
+E3 sequential sampling 0.42
+I3 controlled move / slippage 1 / 1.5
+K3 total / incoming / resolved / lower success 60 / 0.6 / 0.75 / 1
+L3 savings and payback -6 / 6 / 20
+C4 click rates 0.08 / 0.1
+I4 matte / shiny 0.95 / 0.7
+J4 all callers / requested transfers 0.18 / 0.24 / 0.9 / 0.6
+K4 service / light rework / heavy rework 38.4 / 68.4 / 118.4
+L4 months / net at six months 8 / -600
+C5 books kept / click rate delta pp 10 / 9 / 15
+D5 decimal GB under 2-byte assumption 70 / 6
+E5 runs per version 60
+F5 recall / precision / misses 0.8 / 0.2857142857 / 2
+G5 supported answers 6 / 6
+H5 reported / pass / handoff / stalled 80 / 0.875 / 15 / 5
+I5 throughput 0.98 / 0.6 / 0.942 / 174 / 117.75 / 125.6
+J5 observed resolutions 0.7 / 0.8
+K5 server and full mean Wh 0.4 / 0.5
+L5 staff minutes 600 / 600 / 660

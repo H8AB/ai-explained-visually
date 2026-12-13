@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books.
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure.
+Scene direction (not for printing): Two different everyday bookstore customers on phones, never show demographic labels or stereotypical ethnic features. A stuck caller on hold, then an easy large handset symbol leads to human staff with headset, plus noisy street versus quiet indoors.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear large Heiti, include any Latin terms and numerals precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: AI 使用中的隐私与公平
+Question: 换种口音，找人工客服就更难吗？
+Caption 1: 两组来电，转人工的比例不同
+Caption 2: 再查是谁想转却没转成
+Caption 3: 还得比较通话噪声和等待时间
+Takeaway: 别让求助的人卡在语音菜单里。
+Disclosure: 虚构书店 · 教学示例

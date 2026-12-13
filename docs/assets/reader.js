@@ -14,8 +14,18 @@ const params=new URLSearchParams(location.search);
 if(el('q')){
  const input=el('q'),cards=all('.card'),allSeasons=all('.season');
  document.querySelector('.tools').hidden=false;
+ const quick=el('showdemos')||document.createElement('button');
+ if(!quick.parentElement)document.querySelector('.tools').appendChild(quick);
+ quick.parentElement.hidden=false;
+ quick.onclick=()=>{
+  input.value=quick.getAttribute('aria-pressed')==='true'?'':tr('互动演示','interactive');
+  filter()
+ };
  function filter(){
    const phrase=input.value.trim().toLowerCase();
+   const showing=phrase==='互动演示'||phrase==='interactive';
+   quick.setAttribute('aria-pressed',String(showing));
+   quick.textContent=showing?tr('返回全部 72 课','Show all 72 lessons'):tr('只看 12 个互动演示','Show 12 interactive examples');
    let count=0;
    for(const c of cards){
      c.hidden=phrase!==''&&!(c.dataset.find+' '+c.textContent).toLowerCase().includes(phrase);
@@ -26,6 +36,7 @@ if(el('q')){
    el('results').textContent=phrase?tr('找到 '+count+' 课',count+' lessons found'):'';
    syncSwitch()
  }
+ for(const a of all('a[href^="#s"]'))a.addEventListener('click',()=>{if(input.value){input.value='';filter()}});
  input.value=params.get('q')||'';input.addEventListener('input',filter);
  el('clear').onclick=()=>{input.value='';filter();input.focus()};
  filter();
@@ -38,6 +49,31 @@ if(el('image')&&el('zoom').showModal){
 }
 const f=n=>String(+n.toFixed(3));
 const demos={
+ K3:[0,100,1,80,tr('办成的咨询数','Cases resolved'),v=>{
+   const unit=v?f(60/v):null;
+   return tr('100 件咨询共花 60 元。','100 incoming cases cost 60 yuan. ')+(v?tr('办成一件平均花 '+unit+' 元。','Each resolution costs '+unit+' yuan on average.'):tr('没有一件办成，无法计算每件办成的费用。','No successes. Cost per resolution is undefined.'))
+ }],
+ L3:[0,12,1,3,tr('每月处理的批数','Batches per month'),v=>{
+   const cost=30+60*v,old=72*v,saving=old-cost;
+   return tr('原来 '+old+' 元，现在 '+cost+' 元，含月费 30 元。','Old cost '+old+' yuan. New cost '+cost+' yuan including a 30-yuan fee. ')+(saving>0?tr('每月少花 '+saving+' 元。接入费 120 元，需 '+Math.ceil(120/saving)+' 个整月才能收回。','Monthly saving '+saving+' yuan. Recover the 120-yuan setup fee by month '+Math.ceil(120/saving)+'.'):tr('每月多花 '+(-saving)+' 元，无法收回接入费。','Monthly cost rises by '+(-saving)+' yuan. Setup is never recovered at this volume.'))
+ }],
+ K4:[0,60,1,15,tr('每件投诉返工费用（元）','Rework per complaint (yuan)'),v=>{
+   const cost=38.4+2*v;
+   return tr('模型费 38.4 元，加上两件投诉返工 '+2*v+' 元，共 '+f(cost)+' 元。','Model fees 38.4 yuan plus '+2*v+' for two complaints gives '+f(cost)+' yuan. ')+tr('原来 100 元，现'+(cost>100?'多花':'少花')+f(Math.abs(100-cost))+' 元。','Compared with the original 100, that is '+f(Math.abs(100-cost))+' yuan '+(cost>100?'more.':'less.'))
+ }],
+ L4:[0,24,1,6,tr('换服务后使用的月数','Months after switching'),v=>{
+   const net=300*v-2400;
+   return tr('每月省 300 元，迁移费 2,400 元。','Save 300 yuan a month after a 2,400-yuan migration. ')+(net===0?tr('刚好收回迁移费。','Exactly breaks even.'):net>0?tr('累计净省 '+net+' 元。','Net saving '+net+' yuan.'):tr('还差 '+(-net)+' 元才能收回迁移费。',(-net)+' yuan left to recover.'))
+ }],
+ C5:[0,14,1,5,tr('新书单的退货人数','Returns on the new list'),v=>{
+   const diff=14-v-10;
+   return tr('每组 100 人。旧书单留下 10 本，新书单买了 14 本，留下 '+(14-v)+' 本。','Each group has 100 readers. The old list kept 10 books. Buyers on the new list keep '+(14-v)+' of 14. ')+(diff===0?tr('两组持平。','The groups tie.'):tr('新书单'+(diff>0?'多':'少')+'留下 '+Math.abs(diff)+' 本。',Math.abs(diff)+' '+(diff>0?'more':'fewer')+' on the new list.'))+tr('点击人数仍是旧版 30、新版 45。',' Clickers remain 30 vs. 45.')
+ }],
+ L5:[50,250,5,150,tr('每周咨询件数','Weekly inquiries'),v=>{
+   const total=v*4+60,delta=total-600;
+   return tr('现在每件 4 分钟，另需复核 60 分钟，每周共 '+total+' 分钟。','Four minutes per case and 60 for review give '+total+' minutes a week. ')+(delta===0?tr('与原来的 600 分钟持平。','Equal to the original 600 minutes.'):tr('比原来每周'+(delta>0?'多用':'少用')+Math.abs(delta)+' 分钟。',Math.abs(delta)+' minutes '+(delta>0?'above':'below')+' the original 600.'))
+ }],
+
  J1:[0,100,5,50,tr('报警门槛','Alert threshold'),v=>{
  const books=[[90,true],[70,false],[55,true],[50,false],[30,false],[10,false]];
  let flag=0,miss=0,falseAlarm=0;

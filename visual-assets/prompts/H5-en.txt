@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books.
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure.
+Scene direction (not for printing): Order slips on desk, clerk checks closed-looking envelopes and sends a few back with red marks, stack of approved teal slips and staff member handling rest. No attempt to count the drawn stacks.
+ALL visible text must use exactly the copy below, in polished English in a bold, legible sans serif. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: AI agents on the job
+Question: How many jobs really got done?
+Caption 1: 80 of 100 tasks are marked done.
+Caption 2: 10 of those need fixing.
+Caption 3: 70 pass on the first try.
+Takeaway: Track rework and human handoffs.
+Disclosure: Fictional shop · Worked example

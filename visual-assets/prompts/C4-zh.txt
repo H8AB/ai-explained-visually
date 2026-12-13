@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books.
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure.
+Scene direction (not for printing): A bright red favorite at the front of a book display hides a blue new title. Phone clicks strengthen the same red book's presence. Clerk rotates blue to a front spot, new shopper notices. No literal charts.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear large Heiti, include any Latin terms and numerals precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: 推荐系统的反馈循环
+Question: 为什么总是那几本书排在前面？
+Caption 1: 排在前面，更容易被看见
+Caption 2: 点击越多，下次越靠前
+Caption 3: 给新书留个位置，再看读者反应
+Takeaway: 没人点，可能只是没人看见。
+Disclosure: 虚构书店 · 教学示例

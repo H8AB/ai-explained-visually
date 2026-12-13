@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books.
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure.
+Scene direction (not for printing): Bookshop forecasting demonstration. Clerk compares a short stack to a taller stack, turns an unlabelled dial upwards, observes a blue forecast bar closer to the taller red sales bar. No chart labels or scale. Estimates can be fractional, never draw a fraction of a book.
+ALL visible text must use exactly the copy below, in polished English in a bold, legible sans serif. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: One model update
+Question: We predicted two sales. Four sold. What changes?
+Caption 1: The first estimate is 2 books.
+Caption 2: Adjust the weight from 1 to 1.4.
+Caption 3: The new estimate is 2.8 books.
+Takeaway: Check the change on fresh orders.
+Disclosure: Fictional shop · Worked example

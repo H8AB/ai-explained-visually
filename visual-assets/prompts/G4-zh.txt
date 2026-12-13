@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books.
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure.
+Scene direction (not for printing): First a manager posts a new blue paper on the board over an old red one, second a search screen finds a RED old notice, third phone shows a RED saved notice beside blue actual notice, reader puzzled. Use clocks as icons without numerals.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear large Heiti, include any Latin terms and numerals precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: 知识库更新与访问权限
+Question: 店长改了通知，手机怎么还在显示旧时间？
+Caption 1: 店长已经改了原文
+Caption 2: 搜索结果还指向旧版
+Caption 3: 手机也可能留着上次的回答
+Takeaway: 更新时，还要核对谁能看。
+Disclosure: 虚构书店 · 教学示例

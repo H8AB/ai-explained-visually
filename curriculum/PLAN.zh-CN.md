@@ -1,6 +1,6 @@
 # 图解 AI 世界 · 整体内容方案
 
-**AI, Explained Visually**　·　2026-12-12　·　原始规划存档。前三期已经制作完成，最新进度见[项目首页](../README.md)。
+**AI, Explained Visually**　·　2026-12-12　·　原始规划存档。六期已经制作完成，最新进度见[项目首页](../README.md)。
 
 AI 告诉你，书店今晚九点关门，还附上了一条链接。你八点赶到，门却锁了。它到底漏看了什么？
 
@@ -8,7 +8,7 @@ AI 告诉你，书店今晚九点关门，还附上了一条链接。你八点�
 
 面向好奇的普通读者、学生、职场使用者和产品决策者。从日常经验讲起，无需编程、大学数学、账号或付费模型。12 个方向，每个方向 6 层，共 72 个基础单元。基础课每单元先做 1 篇，按需要再补案例与专题，分开计数。每篇计划中英文各一张主图和配套文字。
 
-[离线课程前三期](../docs/index.html) · [课程数据](original-blueprint.json) · [中文样图](../docs/posters/zh/G0.png) · [English poster](../docs/posters/en/G0.png) · [提示词和校对记录](../reviews/README.md)
+[离线课程六期](../docs/index.html) · [课程数据](original-blueprint.json) · [中文样图](../docs/posters/zh/G0.png) · [English poster](../docs/posters/en/G0.png) · [提示词和校对记录](../reviews/README.md)
 
 ## 一、当下 AI 产业的五个观察角度
 

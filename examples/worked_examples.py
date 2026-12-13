@@ -73,3 +73,34 @@ if __name__ == '__main__':
     check('K2 short input',latency(.2),(.6,1.6))
     check('K2 long input',latency(1.2),(1.6,2.6))
     check('L2 before / after / minutes saved',(120+15,35+40,120+15-35-40),(135,75,60))
+
+    # Book club, branch rollout and industry evidence.
+    check('B3 absolute error',abs(90-84),6)
+    check('C3 available choices and shortlist',(6-3,6-3-1),(3,2))
+    w = learn(.1)[2]
+    gradient = (2*w-4)*2
+    check('D3 second step and loss on another case',(gradient,w-.1*gradient,(2*w-2)**2/2),(-2.4,1.64,.32))
+    check('E3 sequential sampling', .60*.70,.42)
+    check('I3 controlled move / slippage',(3-2,3-1.5),(1,1.5))
+    total=18+6+24+12
+    check('K3 total / incoming / resolved / lower success',(total,total/100,total/80,total/60),(60,.6,.75,1))
+    net=lambda batches:(72-60)*batches-30
+    check('L3 savings and payback',(net(2),net(3),120/net(3)),(-6,6,20))
+    check('C4 click rates',(80/1000,5/50),(.08,.1))
+    check('I4 matte / shiny',(19/20,14/20),(.95,.7))
+    check('J4 all callers / requested transfers',(18/100,24/100,18/20,24/40),(.18,.24,.9,.6))
+    cheap=80-5+2
+    service=cheap*.2+(100-cheap)*1
+    check('K4 service / light rework / heavy rework',(service,service+2*15,service+2*40),(38.4,68.4,118.4))
+    check('L4 months / net at six months',(2400/(900-600),6*(900-600)-2400),(8,-600))
+    check('C5 books kept / click rate delta pp',(12-2,14-5,45-30),(10,9,15))
+    check('D5 decimal GB under 2-byte assumption',(35*2,3*2),(70,6))
+    check('E5 runs per version',20*3,60)
+    check('F5 recall / precision / misses',(8/10,8/28,10-8),(.8,F(2,7),2))
+    check('G5 supported answers',(8*(6/8),6*(6/6)),(6,6))
+    check('H5 reported / pass / handoff / stalled',(80,(80-10)/80,15,100-80-15),(80,.875,15,5))
+    done=882+60
+    check('I5 throughput',(882/900,60/100,done/1000,(1000-done)*3,done/8,done/7.5),(.98,.6,.942,174,117.75,125.6))
+    check('J5 observed resolutions',(28/40,32/40),(.7,.8))
+    check('K5 server and full mean Wh',(12000/30000,15000/30000),(.4,.5))
+    check('L5 staff minutes',(100*6,150*4,150*4+60),(600,600,660))

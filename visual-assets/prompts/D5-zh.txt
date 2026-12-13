@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books.
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure.
+Scene direction (not for printing): A library analogy for mixture of experts. Shelves of colored binders all needed, a clerk selects just a few colored binders for one question, a trolley carries them to reading desk. No faces on machines, no scientific claims in labels.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear large Heiti, include any Latin terms and numerals precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: AI 模型的大小与运行速度
+Question: 模型只用一部分，为什么电脑还装不下？
+Caption 1: 整套模型要有地方存
+Caption 2: 每一步只请部分专家来算
+Caption 3: 还要花时间搬运数据
+Takeaway: 装不装得下，回答有多快，分开看。
+Disclosure: 虚构书店 · 教学示例
