@@ -1,0 +1,137 @@
+{
+ "M1": {
+  "name": "Lewis et al. · Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/abs/2005.11401",
+  "checked": "2026-12-12"
+ },
+ "M2": {
+  "name": "AWS · Missing values in retail demand",
+  "url": "https://docs.aws.amazon.com/forecast/latest/dg/howitworks-missing-values.html",
+  "checked": "2026-12-12"
+ },
+ "M3": {
+  "name": "Google Research · Optimizing LLM-based trip planning",
+  "url": "https://research.google/blog/optimizing-llm-based-trip-planning/",
+  "checked": "2026-12-12"
+ },
+ "M5": {
+  "name": "DeepMind · Robot learning in simulation",
+  "url": "https://deepmind.google/research/publications/31284/",
+  "checked": "2026-12-12"
+ },
+ "T1": {
+  "name": "Google · Accuracy, recall and precision",
+  "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+  "checked": "2026-12-12"
+ },
+ "T2": {
+  "name": "Google · Overfitting",
+  "url": "https://developers.google.com/machine-learning/crash-course/overfitting/overfitting",
+  "checked": "2026-12-12"
+ },
+ "T3": {
+  "name": "Google · What is machine learning?",
+  "url": "https://developers.google.com/machine-learning/intro-to-ml/what-is-ml",
+  "checked": "2026-12-12"
+ },
+ "T4": {
+  "name": "Google · Recommendation systems",
+  "url": "https://developers.google.com/machine-learning/recommendation/overview/types",
+  "checked": "2026-12-12"
+ },
+ "T5": {
+  "name": "Google · Nodes and hidden layers",
+  "url": "https://developers.google.com/machine-learning/crash-course/neural-networks/nodes-hidden-layers",
+  "checked": "2026-12-12"
+ },
+ "T6": {
+  "name": "Hugging Face · Tokenization algorithms",
+  "url": "https://huggingface.co/docs/transformers/en/tokenizer_summary",
+  "checked": "2026-12-12"
+ },
+ "T7": {
+  "name": "Radford et al. · Image and text representations",
+  "url": "https://arxiv.org/abs/2103.00020",
+  "checked": "2026-12-12"
+ },
+ "T8": {
+  "name": "Apple · Core ML",
+  "url": "https://developer.apple.com/documentation/coreml/",
+  "checked": "2026-12-12"
+ },
+ "T9": {
+  "name": "Steven W. Smith · Sampling and reconstruction",
+  "url": "https://www.dspguide.com/ch3.htm",
+  "checked": "2026-12-12"
+ },
+ "T10": {
+  "name": "Spinning Up · Reinforcement learning",
+  "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+  "checked": "2026-12-12"
+ },
+ "T11": {
+  "name": "NVIDIA · GPU performance and memory",
+  "url": "https://docs.nvidia.com/deeplearning/performance/dl-performance-gpu-background/index.html",
+  "checked": "2026-12-12"
+ },
+ "T12": {
+  "name": "OSI · Open Source AI Definition 1.0",
+  "url": "https://opensource.org/ai/open-source-ai-definition",
+  "checked": "2026-12-12"
+ },
+ "T13": {
+  "name": "CMU · Search and games",
+  "url": "https://www.cs.cmu.edu/~15281/coursenotes/search/index.html",
+  "checked": "2026-12-12"
+ },
+ "T14": {
+  "name": "PyTorch · Automatic differentiation",
+  "url": "https://pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html",
+  "checked": "2026-12-12"
+ },
+ "T15": {
+  "name": "Vaswani et al. · Attention Is All You Need",
+  "url": "https://arxiv.org/abs/1706.03762",
+  "checked": "2026-12-12"
+ },
+ "T16": {
+  "name": "Microsoft Learn · Document chunking",
+  "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents",
+  "checked": "2026-12-12"
+ },
+ "T17": {
+  "name": "Anthropic · Building effective agents",
+  "url": "https://www.anthropic.com/research/building-effective-agents",
+  "checked": "2026-12-12"
+ },
+ "T18": {
+  "name": "AWS · Making retries safe",
+  "url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-apis/",
+  "checked": "2026-12-12"
+ },
+ "T19": {
+  "name": "Guo et al. · On Calibration of Modern Neural Networks",
+  "url": "https://arxiv.org/abs/1706.04599",
+  "checked": "2026-12-12"
+ },
+ "T20": {
+  "name": "NVIDIA · Time to first token",
+  "url": "https://docs.nvidia.com/nim/benchmarking/llm/latest/metrics.html",
+  "checked": "2026-12-12"
+ },
+ "T21": {
+  "name": "Hugging Face · How caching works",
+  "url": "https://huggingface.co/docs/transformers/en/cache_explanation",
+  "checked": "2026-12-12"
+ },
+ "T22": {
+  "name": "Brown et al. · Language Models are Few-Shot Learners",
+  "url": "https://arxiv.org/abs/2005.14165",
+  "checked": "2026-12-12"
+ },
+ "T23": {
+  "name": "Anthropic · Writing tools for AI agents",
+  "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+  "checked": "2026-12-12"
+ }
+}

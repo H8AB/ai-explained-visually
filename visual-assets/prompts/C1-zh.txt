@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books. 
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure. 
+Scene direction (not for printing): A bookstore analyst with an order ledger. Show parcel with return arrow, stack of books under a calendar, small clusters of books with matching sparkline shapes. No labels on charts.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear Heiti, include any given Latin terms precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: 分类、数量预测与聚类
+Question: 同一份订单，能回答哪些问题？
+Caption 1: 分类：这笔订单会退货吗？
+Caption 2: 回归：下周预计卖几本？
+Caption 3: 聚类：哪些书的销量变化相似？
+Takeaway: 先想清楚要知道什么，再选方法。
+Disclosure: 虚构书店 · 教学示例

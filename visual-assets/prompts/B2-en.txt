@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books. 
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure. 
+Scene direction (not for printing): A diverse crowd of adult readers, small subset submit review cards, thumbs up symbol, silent customers with empty speech bubbles. No number grids or countable groups. Exact numerals.
+ALL visible text must use exactly the copy below, in English in bold clean sans serif. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: Sampling and selection bias
+Question: Do 90% positive reviews mean happy customers?
+Caption 1: Of 100 customers, 20 leave a review.
+Caption 2: 18 of those reviews are positive.
+Caption 3: We don't know what the other 80 think.
+Takeaway: The 90% applies to reviewers.
+Disclosure: Fictional bookstore · Teaching example

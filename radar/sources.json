@@ -1,0 +1,363 @@
+{
+  "01": {
+    "id": "R01",
+    "url": "https://aws.amazon.com/blogs/machine-learning/cut-generative-ai-costs-code-for-rules-models-for-judgment/",
+    "source_date": "2026-11-17",
+    "checked": "2026-12-12",
+    "review_due": "2027-01-12",
+    "units": [
+      "A0",
+      "H0",
+      "A1",
+      "H1"
+    ],
+    "zh": {
+      "name": "AWS 技术团队 · 工程建议",
+      "body": "AWS 用客服流程举例。订单号有几位，用普通程序就能检查。顾客是想取消订单还是退货，可以让语言模型帮忙判断。要算能省多少钱，还得看自家的订单和处理成本。"
+    },
+    "en": {
+      "name": "AWS · Customer support example",
+      "body": "AWS separates order-number format checks from interpreting customer messages. This is an architecture example, with no universal cost estimate."
+    }
+  },
+  "02": {
+    "id": "R02",
+    "url": "https://cloud.google.com/blog/topics/retail/how-target-rebuilt-retail-discovery-with-spanner-graph",
+    "source_date": "2026-08-04",
+    "checked": "2026-12-12",
+    "review_due": "2027-01-12",
+    "units": [
+      "A0",
+      "G0",
+      "B0",
+      "B1",
+      "C1",
+      "G1",
+      "F2"
+    ],
+    "zh": {
+      "name": "Target 团队 / Google Cloud · 企业实践",
+      "body": "美国零售商 Target 复盘了 2025 年假日季的礼物导购。它既能查关键词、找意思相近的商品，也能查商品之间的关系。这是商家和技术供应商合写的案例，其他商家选数据库时仍需自己测试。"
+    },
+    "en": {
+      "name": "Target / Google Cloud · Gift Finder",
+      "body": "Target describes its 2025 holiday shopping assistant and how its team combined keyword, vector and relationship data. A joint engineering account cannot establish which database is best for other stores."
+    }
+  },
+  "03": {
+    "id": "R03",
+    "url": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/",
+    "source_date": "2026-11-11",
+    "checked": "2026-12-12",
+    "review_due": "2027-01-12",
+    "units": [
+      "C0",
+      "C1",
+      "C2"
+    ],
+    "zh": {
+      "name": "Meta 工程团队 · 线上系统",
+      "body": "Meta 的广告系统 Intelligent Delivery 要在有限的时间里作选择。可以多比较几条广告，也可以把时间用在少数广告上，打分更细。书店还要另外看退货和读者满意度。"
+    },
+    "en": {
+      "name": "Meta · Intelligent Delivery",
+      "body": "The ads team explains how it allocates computing time across ranking candidates. A platform's advertising objectives are different from a bookseller's customer-satisfaction measures."
+    }
+  },
+  "04": {
+    "id": "R04",
+    "url": "https://engineering.fb.com/2026/10/13/ml-applications/generative-ads-model-gem-scaling-frontier-ads-ai/",
+    "source_date": "2026-10-13",
+    "checked": "2026-12-12",
+    "review_due": "2027-01-12",
+    "units": [
+      "D1",
+      "D2"
+    ],
+    "zh": {
+      "name": "Meta 工程团队 · 训练与部署",
+      "body": "Meta 介绍了 2026 版广告推荐模型 GEM 的训练过程。一个大模型从多项广告业务中学习，再让实际打分的小模型利用它学到的信息。换到其他行业，效果需要重新测。"
+    },
+    "en": {
+      "name": "Meta · GEM, 2026 edition",
+      "body": "The team describes training a central ads model and transferring learned representations to other models. The reported design belongs to that advertising system."
+    }
+  },
+  "05": {
+    "id": "R05",
+    "url": "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b",
+    "source_date": "2026-12-10",
+    "checked": "2026-12-12",
+    "review_due": "2026-12-26",
+    "units": [
+      "E1",
+      "K1",
+      "L1",
+      "E2",
+      "K2"
+    ],
+    "zh": {
+      "name": "阿里云百炼 · 模型说明",
+      "body": "模型在训练中学到的数值叫参数。阿里云介绍，Qwen4-35B-A3B 共有约 350 亿个参数，生成文字时每一步约有 30 亿个参与计算。模型文件依然要存放其他参数。要判断一台电脑能不能运行它，还要看存储格式、缓存和运行方式。同一页还列出 100 万个词元的上下文容量。输入、输出不能同时达到各自的上限。"
+    },
+    "en": {
+      "name": "Alibaba Cloud · Qwen4-35B-A3B",
+      "body": "The December specification lists a one-million-token context window. Input and output cannot both reach their individual maxima together. The model has about 35 billion parameters, with roughly 3 billion used each step. Memory needs also depend on storage format, cache and runtime."
+    }
+  },
+  "06": {
+    "id": "R06",
+    "url": "https://deepmind.google/models/model-cards/gemini-4-audio/",
+    "source_date": "2026-12",
+    "checked": "2026-12-12",
+    "review_due": "2026-12-26",
+    "units": [
+      "F0",
+      "K0",
+      "F1"
+    ],
+    "zh": {
+      "name": "Google DeepMind · 模型卡",
+      "body": "谷歌在 12 月的 Gemini 4 Audio 说明里写道，Live 能接收声音、图像、视频和文字。Live Translate 列出的输入只有声音。某个应用究竟会把什么发给模型，还要看它自己的功能和数据说明。"
+    },
+    "en": {
+      "name": "Google DeepMind · Gemini 4 Audio",
+      "body": "The December model card lists audio, images, video and text inputs for Live, while Live Translate lists audio input. Check which inputs an actual app passes through."
+    }
+  },
+  "07": {
+    "id": "R07",
+    "url": "https://aclanthology.org/2026.aacl-long.42/",
+    "source_date": "2026-11",
+    "checked": "2026-12-12",
+    "review_due": "2027-01-12",
+    "units": [
+      "E0",
+      "G0",
+      "G2"
+    ],
+    "zh": {
+      "name": "Yao 等 / AACL-IJCNLP · 研究基准",
+      "body": "研究人员把美国法规修订前后的文本配成 805 对，设计了 3,220 个问题，分别检查文件来源、指定日期是否有效、原文能否支持回答。即使资料给对了，回答也可能有错。研究中的得分只适用于这套测试。"
+    },
+    "en": {
+      "name": "Yao et al. · AACL-IJCNLP",
+      "body": "LawInForce-eCFR tests versions and dates with 805 amendment pairs and 3,220 controlled questions. Its retrieval scores apply to the study's legal corpus. Correct evidence still leaves room for generation errors."
+    }
+  },
+  "08": {
+    "id": "R08",
+    "url": "https://github.blog/changelog/2026-07-23-github-mobile-fix-failing-actions-checks-with-copilot-cloud-agent/",
+    "source_date": "2026-07-23",
+    "checked": "2026-12-12",
+    "review_due": "2026-12-26",
+    "units": [
+      "H0",
+      "H2"
+    ],
+    "zh": {
+      "name": "GitHub 产品团队 · 功能发布",
+      "body": "GitHub 宣布，自动检查失败后，开发者可以在手机上请 Copilot 查找原因并尝试修复代码。收到请求后，修改是否正确、是否已合并，仍要看检查结果和项目记录。"
+    },
+    "en": {
+      "name": "GitHub Mobile · Fix failing checks",
+      "body": "GitHub announced that a failed Actions check could start a Copilot coding task on mobile. Capability at launch does not guarantee a correct or merged fix."
+    }
+  },
+  "09": {
+    "id": "R09",
+    "url": "https://www.aboutamazon.com/news/operations/amazon-vulcan-robot-pick-stow-touch",
+    "source_date": "2026-06-04",
+    "checked": "2026-12-12",
+    "review_due": "2027-01-12",
+    "units": [
+      "I0",
+      "I1",
+      "A2",
+      "I2"
+    ],
+    "zh": {
+      "name": "Amazon 运营团队 · 现场部署",
+      "body": "亚马逊在 2026 年 6 月更新了仓库机器人 Vulcan 的介绍，解释了机器人怎样感知接触和力度，哪些环节由员工接手。仅凭现场演示，无法确定某个动作是怎样训练出来的。"
+    },
+    "en": {
+      "name": "Amazon · Vulcan",
+      "body": "The June 2026 update describes contact and force sensing in warehouse handling. It does not establish which learning algorithm a particular action uses."
+    }
+  },
+  "10": {
+    "id": "R10",
+    "url": "https://openai.com/safety-alignment/eval-production-behavior-gap/",
+    "source_date": "2026-11-03",
+    "checked": "2026-12-12",
+    "review_due": "2027-01-12",
+    "units": [
+      "J2"
+    ],
+    "zh": {
+      "name": "OpenAI 研究团队 · 厂商研究",
+      "body": "OpenAI 研究了六个模型遇到特定警示后能否正确停下。研究人员挑出相似的测试题和 Codex 实际任务来比较，六个模型在这组测试中的成功率都更低。其他任务的差距和方向可能不同。"
+    },
+    "en": {
+      "name": "OpenAI · Evaluation and production",
+      "body": "Six models showed lower success in the selected warning-handling evaluations than in matched production decisions. The direction is specific to the task, matching method and sample."
+    }
+  },
+  "11": {
+    "id": "R11",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+    "source_date": "2026-12-01",
+    "checked": "2026-12-12",
+    "review_due": "2026-12-26",
+    "units": [
+      "H1",
+      "K2"
+    ],
+    "zh": {
+      "name": "AWS 产品团队 · 受限预览",
+      "body": "AWS 公布了 Amazon Bedrock Gateway 的一项预览功能。企业可以先看系统会把问题分给哪个模型、预计要花多少钱，再决定是否切换。公告发布时只对部分用户开放，实际成本和等待时间还要自己测。"
+    },
+    "en": {
+      "name": "AWS · Bedrock Gateway",
+      "body": "The limited preview described access controls, spending limits and model routing. Early cost estimates are vendor reports and need validation on a buyer's own traffic."
+    }
+  },
+  "12": {
+    "id": "R12",
+    "url": "https://www.anthropic.com/research/working-with-ai",
+    "source_date": "2026-11-23",
+    "checked": "2026-12-12",
+    "review_due": "2027-01-12",
+    "units": [
+      "L0",
+      "B1",
+      "B2",
+      "L2"
+    ],
+    "zh": {
+      "name": "Anthropic 研究团队 · 客户访谈",
+      "body": "Anthropic 对 58 家美国客户企业做了 66 次访谈。有人提到代码写得更快了，后面的审核、销售或决策却跟不上。访谈能指出工作卡在哪里，无法据此算出全行业增效或岗位变化。"
+    },
+    "en": {
+      "name": "Anthropic · Working with AI",
+      "body": "In 66 interviews across 58 US customer organizations, some participants described review or decision bottlenecks after coding accelerated. These interviews cannot estimate economy-wide jobs or productivity."
+    }
+  },
+  "13": {
+    "id": "R13",
+    "url": "https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm",
+    "source_date": "2026-11-20",
+    "checked": "2026-12-12",
+    "review_due": "2027-01-12",
+    "units": [
+      "K0",
+      "L0"
+    ],
+    "zh": {
+      "name": "国家网信办 · 行政统计",
+      "body": "国家网信办公告显示，2026 年 9 至 10 月，新增 133 款生成式人工智能服务完成备案，另有 224 款应用或功能完成登记。两类记录各有统计口径，把它们相加得不到模型总数，也看不出每款应用有多少用户。"
+    },
+    "en": {
+      "name": "Cyberspace Administration of China",
+      "body": "China recorded 133 new generative AI service filings and 224 new registrations of apps or features in September and October 2026. The two categories cannot be added to count models or users."
+    }
+  },
+  "14": {
+    "id": "R14",
+    "url": "https://www.news.cn/politics/20261208/f9c2fa34135e405fb800cbe170be94d9/c.html",
+    "source_date": "2026-12-08",
+    "checked": "2026-12-12",
+    "review_due": "2027-01-12",
+    "units": [
+      "D0",
+      "J0",
+      "D1",
+      "F1",
+      "J1",
+      "J2"
+    ],
+    "zh": {
+      "name": "人民日报 / 新华网 · 现场报道",
+      "body": "《人民日报》报道了重庆赛力斯工厂用摄像设备检查底盘装配的工位。报道能告诉我们相机用在哪里。要算全厂的漏检率，还得知道实际有多少缺陷，其中多少漏过了检查。"
+    },
+    "en": {
+      "name": "People’s Daily via Xinhua · SERES",
+      "body": "The report describes camera-based assembly checks at a Chongqing factory. It does not supply independently verified plant-wide miss rates."
+    }
+  },
+  "15": {
+    "id": "R15",
+    "url": "https://www.cac.gov.cn/2026-12/08/c_1798489292340534.htm",
+    "source_date": "2026-12-08",
+    "checked": "2026-12-12",
+    "review_due": "2027-01-12",
+    "units": [
+      "H2"
+    ],
+    "zh": {
+      "name": "人民日报 / 中国网信网 · 行业报道",
+      "body": "据《人民日报》报道，上海汽轮机厂把工艺知识图谱和大语言模型结合起来，帮助生成叶片工艺方案。报道没有说明审批能否自动完成，也缺少估算投资回报所需的对照数据。"
+    },
+    "en": {
+      "name": "People’s Daily · Manufacturing",
+      "body": "A Shanghai turbine factory uses a process knowledge graph and language models in planning. The report does not establish return on investment or autonomous approval."
+    }
+  },
+  "16": {
+    "id": "R16",
+    "url": "https://www.alibabacloud.com/help/en/model-studio/token-plan-product-updates",
+    "source_date": "2026-11-25",
+    "checked": "2026-12-12",
+    "review_due": "2026-12-26",
+    "units": [
+      "L1"
+    ],
+    "zh": {
+      "name": "阿里云百炼 · 服务变更",
+      "body": "从北京时间 11 月 25 日 10 时起，阿里云在公告涉及的 Token Plan 服务中停用 qwen4-max-preview。继续使用旧名称的请求由 qwen4-max 回答，费用也按新规则计算。其他服务渠道要另查。"
+    },
+    "en": {
+      "name": "Alibaba Cloud · Token Plan",
+      "body": "The November 25 change routed the retired qwen4-max-preview ID to qwen4-max with different billing. This applies to the service in the notice. Check other channels separately."
+    }
+  },
+  "17": {
+    "id": "R17",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+    "source_date": "2026-11-17",
+    "checked": "2026-12-12",
+    "review_due": "2027-01-12",
+    "units": [
+      "L0",
+      "K1"
+    ],
+    "zh": {
+      "name": "NVIDIA 投资者关系 · 公司财报",
+      "body": "英伟达披露，截至 2026 年 10 月 25 日的季度，数据中心业务收入为 1,076 亿美元。财报把它列为 2027 财年第三季度。这是供应商一项业务的收入，不能据此推算 AI 应用的利润或全行业规模。"
+    },
+    "en": {
+      "name": "NVIDIA · Q3 fiscal 2027",
+      "body": "NVIDIA reported USD 107.6 billion in data-center revenue for the quarter ending October 25, 2026. This is one supplier's segment revenue, distinct from application profits."
+    }
+  },
+  "18": {
+    "id": "R18",
+    "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+    "source_date": "2026-02-24",
+    "checked": "2026-12-12",
+    "review_due": "2027-01-12",
+    "units": [
+      "B2",
+      "C2",
+      "L2"
+    ],
+    "zh": {
+      "name": "METR · 研究方法更新",
+      "body": "METR 在 2025 年 8 月启动了开发者效率的后续实验。团队后来指出，谁愿意参加实验发生了变化，同时运行多个 AI 助手也让计时更难。凭这次实验很难判断一般开发者用 AI 能省多少时间。"
+    },
+    "en": {
+      "name": "METR · Study design update",
+      "body": "METR described selection effects and timing problems with concurrent AI agents in the study started in August 2025. It cautioned against inferring typical developer gains from those data."
+    }
+  }
+}

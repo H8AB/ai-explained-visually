@@ -1,0 +1,31 @@
+A0 remaining 0
+G0 hours earlier 3
+B0 observed / recorded / wanted 6 / 8 / 10
+C0 click ratio / CTR % 3 / 10 / 6
+J0 accuracy / recall / alternative accuracy 0.99 / 0 / 0.96
+L0 transactions / balance 415 / 220
+D1 edge response 6 / 0
+F1 page seen at 30 and 2 frames/s 1 / 0
+I1 reward -2 / 2
+J1 0 checks / false alerts / misses 6 / 4 / 0
+J1 50 checks / false alerts / misses 4 / 2 / 0
+J1 55 checks / false alerts / misses 3 / 1 / 0
+J1 80 checks / false alerts / misses 1 / 0 / 1
+J1 95 checks / false alerts / misses 0 / 0 / 2
+K1 weights in decimal GB 2 / 1
+L1 hosting at 10,000 700 / 400
+L1 break-even requests 20000
+L1 hosting at 20,000 800 / 800
+A2 shortcut / main / blocked shortcut 5 / 8 / 11
+B2 response / positive / lower / upper 0.2 / 0.9 / 0.18 / 0.98
+C2 MAE last week / this week 0 / 4/3 / 4/3 / 0
+D2 loss / gradient / weight / prediction / loss 2 / -4 / 1.4 / 2.8 / 0.72
+D2 at minimum 0
+D2 overshoot 3.92
+F2 length and scores 1 / 1 / 0.8
+E2 attention 0.75 / 0.25 / 7
+I2 rewards / mean time -8 / -5 / 5
+J2 expected / observed / gap in percentage points 40 / 0.6 / 20
+K2 short input 0.6 / 1.6
+K2 long input 1.6 / 2.6
+L2 before / after / minutes saved 135 / 75 / 60

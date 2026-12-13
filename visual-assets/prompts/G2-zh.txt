@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books. 
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure. 
+Scene direction (not for printing): An information retrieval mistake. Show one paper torn in two in the first scene, only the bottom torn half under a magnifying glass in the second, and a puzzled reader at a blue store looking at their phone in the third. ABSOLUTELY NO lettering on paper or background, use plain ink line motifs instead. ALL wording should be in the three large captions only. The viewer must never see the name of the branch in panel two.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear Heiti, include any given Latin terms precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: 文档切分与检索排序
+Question: 北店顾客问今天几点关门。
+Caption 1: 原通知分成两段：仅限南店｜今天六点关门
+Caption 2: 搜索只找到“今天六点关门”
+Caption 3: 少了店名，就可能把南店的时间当成北店的
+Takeaway: 每一段都要保留适用门店。
+Disclosure: 虚构书店 · 教学示例

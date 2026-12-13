@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books. 
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure. 
+Scene direction (not for printing): A heavy navy hardback and thin red paperback with matching covers. A reader carrying a heavy bag. Magnifier for query, different strength ribbons for matching, weighted ribbons converging on one representation. Avoid added text or digits.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear Heiti, include any given Latin terms precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: 注意力机制与 Transformer
+Question: “精装书比平装书重，它更难携带。”
+Caption 1: 查询：读到“它”，需要什么线索？
+Caption 2: 键：给前面的词算出匹配分数
+Caption 3: 值：按分数换算的权重汇总信息
+Takeaway: 权重能显示联系，不能证明指代。
+Disclosure: 虚构书店 · 教学示例

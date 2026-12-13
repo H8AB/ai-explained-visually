@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books. 
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure. 
+Scene direction (not for printing): One continuing story. Chat bubble, message sent from phone with loading hourglass, then store clerk locating an existing hold in the ledger, reserved parcel. No text except supplied.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear Heiti, include any given Latin terms precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: AI 智能体与操作结果
+Question: 助手说订好了，订单在哪儿？
+Caption 1: 聊天里说“已预订”
+Caption 2: 请求发出，却没有回音
+Caption 3: 查到有效订单，才能确认成功
+Takeaway: 先查原订单，别急着再订一次。
+Disclosure: 虚构书店 · 教学示例

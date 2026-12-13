@@ -1,0 +1,18 @@
+Original teaching poster, 2:3 portrait. Rich, precise illustration for an adult general audience in the style of a beautifully printed editorial science magazine. Cream paper, deep ink navy typography, saturated vermilion and turquoise accent inks, fine screenprint texture, confident clean linework, strong visual hierarchy. A distinctive corner bookshop under a striped vermilion awning, noon light, large window with books, staff preparing for inventory, a curious adult reader with a smartphone, a tiny ginger cat. One composition, a vivid visual story with large legible type. No robots, generic AI imagery, faux UI, decorative lettering, logos, numbers on clocks, watermarks or filler. Every visible word and number must come from the supplied text, ONCE only per specified occurrence. No text on book spines, walls or shop signs. Safe margin on all sides. Do not crop the text. 
+Layout: top big bold title and curious reader's question above an eye-catching cutaway bookshop scene, illustrating the question. Middle: TWO distinct horizontal illustrated sequences stacked vertically, each read LEFT TO RIGHT. Each sequence has a numbered section heading, source paper document at left, a horizontal clear rightward arrow labeled with the action in the center, and a crisp speech bubble with one answer on the right from a phone. The first row is colored vermilion for the misleading answer. The second is teal for the corrected answer; draw BOTH the regular hours paper behind and the special notice in front in that second row, with a magnifying glass showing attention to the special notice. No crossing or upward arrows. At bottom an important self-contained takeaway, little cat and small but clear disclosure. Keep any question and answer labels exactly as provided, no extra labels. Do not print the instruction keys, quotation marks or symbols used to delimit the text.
+Only simplified Chinese typography, high fidelity sans serif. Exact visible copy:
+Title: 检索增强生成（RAG）
+Reader question: 书店今晚几点关门？
+First row heading: ① 只查到常规时间
+Document: 营业时间
+Document line: 每天至 21:00
+Arrow label: 生成回答
+Speech: 今晚 21:00 关门
+Second row heading: ② 还查到今天的公告
+Front document: 今日盘点
+Document line: 提前至 18:00 关门
+Arrow label: 核对日期再回答
+Speech: 今晚 18:00 关门
+Bottom takeaway in two lines: 先查资料，再生成回答。
+漏掉今天的例外，引用了资料也会答错。
+Disclosure: 虚构书店 · 教学示例

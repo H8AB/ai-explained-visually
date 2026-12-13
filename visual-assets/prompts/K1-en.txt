@@ -1,0 +1,10 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books. 
+Show the exact large headline and question at the top then a sequence of 2 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure. 
+Scene direction (not for printing): Detailed cutaway workstation running a bookstore chatbot. RAM sticks and graphics card with memory chips, close up a data transfer from memory to processor bottleneck, small waiting hourglass. No lettering on chips.
+ALL visible text must use exactly the copy below, in English in bold clean sans serif. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: Compute, memory and video memory
+Question: If a model fits, will it run fast?
+Caption 1: Memory holds weights and temporary data.
+Caption 2: The chip needs those data to compute.
+Takeaway: Slow transfers can leave a fast chip waiting.
+Disclosure: Fictional bookstore · Teaching example

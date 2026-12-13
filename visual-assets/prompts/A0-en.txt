@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books. 
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure. 
+Scene direction (not for printing): The same teal book, a shopper on the phone, an inventory worker checking the last copy, then a reserve slip and a confirmation phone with a simple check mark. Do not print a code.
+ALL visible text must use exactly the copy below, in English in bold clean sans serif. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: How an AI app works
+Question: Who can put a book on hold?
+Caption 1: The model understands the request.
+Caption 2: The inventory system finds one copy.
+Caption 3: The store confirms the hold with a code.
+Takeaway: Check the confirmation before you go.
+Disclosure: Fictional bookstore · Teaching example

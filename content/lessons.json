@@ -1,0 +1,1323 @@
+{
+  "A0": {
+    "id": "A0",
+    "refs": [
+      "02",
+      "01"
+    ],
+    "zh": {
+      "title": "AI 产品的组成",
+      "question": "有现货就帮我留一本，谁来办？",
+      "captions": [
+        "语言模型读懂你想留书",
+        "库存系统查到还剩一本",
+        "预订成功后，系统给出取书码"
+      ],
+      "takeaway": "看见取书码，再去门店。",
+      "explain": "“想给八岁孩子买本好懂的天文书。有货的话，帮我留一本。”这句话里有三件事。挑书要理解年龄和兴趣，查货要读门店记录，留书还要改动记录。能把书介绍得很清楚的助手，可能根本没接入门店系统。",
+      "example": "假设南店有两本，其中一本已被预订。程序算出还有一本可订。你选定版本后，门店再次核对数量，把这本记到你的名下，可订数从 1 变为 0，并返回取书码。另一个人在你之前下单，结果就可能不同。",
+      "limit": "看推荐时查书名和版次，出发前再确认门店、取书码和保留期限。只看到聊天里的“好”，还缺少门店受理的证据。",
+      "work": "零售导购要把“适合孩子”这样的描述和真实商品对应起来。Target 的导购案例展示了商品关系能帮上什么忙。书店里的预订规则是本课假设。",
+      "industry": "Target 怎样帮顾客挑礼物？"
+    },
+    "en": {
+      "title": "How an AI app works",
+      "question": "Who can put a book on hold?",
+      "captions": [
+        "The model understands the request.",
+        "The inventory system finds one copy.",
+        "The store confirms the hold with a code."
+      ],
+      "takeaway": "Check the confirmation before you go.",
+      "explain": "A reader asks for an easy astronomy book for an eight-year-old and wants a copy held if available. Matching interests, checking stock and reserving a copy need different information. A fluent recommendation can come from a model with no access to the store at all.",
+      "example": "South Branch has two copies. One is already on hold, leaving one available. After you choose an edition, the store rechecks availability and records the hold. The available count falls from one to zero and you receive a pickup code. A competing order could change the outcome.",
+      "limit": "Check the branch, pickup code and deadline before leaving home. A friendly acknowledgment in chat tells you very little about the store record.",
+      "work": "Target's gift finder illustrates how retailers connect a vague preference to real products. The reservation rules here belong to our fictional store.",
+      "industry": "How does Target help shoppers choose gifts?"
+    }
+  },
+  "E0": {
+    "id": "E0",
+    "refs": [
+      "07",
+      "M1",
+      "T22"
+    ],
+    "zh": {
+      "title": "语言模型与事实错误",
+      "question": "AI 推荐的书，为什么搜不到？",
+      "captions": [
+        "模型根据前文接着写",
+        "书名听起来像真的",
+        "查目录，却找不到这本书"
+      ],
+      "takeaway": "核对书名、作者和出版社。",
+      "explain": "请助手接着写“如果喜欢月球探险，我推荐……”。它根据前面的文字，给许多可能的下一小段文字分配概率，选出一段，接在后面，再算下一段。训练中学到的书名格式、作者姓名和主题词，都可能被它重新组合。",
+      "example": "假设助手写出《月亮背面的第七码头》，还配上一段生动的书评。这是我们为本课编的书名。请它再写一段简介，只会得到更多文字。去查出版社目录、作者书目和书号，才有机会得到独立证据。",
+      "limit": "一个书店没收录，可能只是没进货。查不到时应说“还没核实”，不宜直接断定世上没有这本书。",
+      "work": "工作中常见的版本是报告里出现一篇题名很像真的论文。先点开原文，核对作者和年份，再找支持结论的那一段。即使提供资料，模型也可能把原意写错。",
+      "industry": "有了正确的原文，AI 还会答错吗？"
+    },
+    "en": {
+      "title": "Language models and factual errors",
+      "question": "Why can't I find the book AI suggested?",
+      "captions": [
+        "The model predicts what comes next.",
+        "The title sounds convincing.",
+        "The catalog has no match."
+      ],
+      "takeaway": "Check the title, author and publisher.",
+      "explain": "Ask a model to finish “For a reader who loves lunar adventures, I recommend …” It assigns probabilities to possible next pieces of text, picks one, appends it and repeats. It can combine a plausible title pattern with an author and theme that never appeared together.",
+      "example": "Suppose it suggests The Seventh Pier on the Far Side of the Moon, a title we invented for this lesson. Asking for a longer synopsis gives you more generated text. A publisher's list, author bibliography and book identifier give you independent ways to check.",
+      "limit": "One shop may simply lack the book. An unsuccessful search leaves the title unverified, and a broader search may still find it.",
+      "work": "For references in a work report, open the paper, check its authors and year, then locate the passage supporting the claim. Even a supplied document can be misrepresented.",
+      "industry": "Can an answer go wrong even with the right source?"
+    }
+  },
+  "G0": {
+    "id": "G0",
+    "refs": [
+      "07",
+      "M1",
+      "02"
+    ],
+    "zh": {
+      "title": "检索增强生成（RAG）",
+      "question": "书店今晚几点关门？",
+      "captions": [
+        "只查到常规时间，回答今晚 21:00 关门。",
+        "还查到今天的盘点公告，核对日期再回答，今晚 18:00 关门。"
+      ],
+      "takeaway": "先查资料，再生成回答。漏掉今天的例外，引用了资料也会答错。",
+      "explain": "检索增强生成，简称 RAG。有人提问，系统先到资料库找相关段落，把问题和找到的段落一起发给语言模型。门店不用每改一次营业时间就重新训练模型。关键在于本次找到了什么，回答又用了哪一条。",
+      "example": "假设同一家店平常 21:00 关门。第一回只搜到常规介绍，回答就可能是 21:00。第二回还搜到店长发的临时公告。核对门店、当地日期和适用范围后，可答“今天盘点，18:00 关门，比平常早三小时”，并附公告。",
+      "limit": "截图只写“今日”，没有发布日期怎么办？先查原帖。无法确认就说明平常时间，并建议联系门店。核对日期是应用额外安排的步骤，单靠检索并不保证会做。",
+      "work": "报销助手也要匹配分公司、出差日期和当时生效的制度。研究人员用有修订记录的文件做过类似测试，找对条文和用对版本要分开检查。",
+      "industry": "同一条规定改了几次，怎样找到当天有效的版本？"
+    },
+    "en": {
+      "title": "Retrieval-Augmented Generation",
+      "question": "When does the bookstore close tonight?",
+      "captions": [
+        "Only regular hours found. We close at 9 PM tonight.",
+        "Today's notice also found. Check the date. We close at 6 PM tonight."
+      ],
+      "takeaway": "Retrieve first, then generate. Even a cited answer can be wrong if it misses today's exception.",
+      "explain": "Retrieval-augmented generation, or RAG, first looks up relevant passages, then gives the question and those passages to a language model. A store can update a notice without retraining the model. What matters is which evidence the system retrieves and uses.",
+      "example": "The usual closing time is 9 PM. A search that finds only the standard listing may yield 9 PM. A second search also finds the manager's notice. After checking the branch, local date and scope, the assistant can cite it and say the store closes at 6 PM for inventory, three hours early.",
+      "limit": "A screenshot saying “today” without a date calls for the original post. If that cannot be verified, state the regular hours and suggest calling. Date checks have to be designed into the application.",
+      "work": "Expense policies also depend on office and travel dates. Research on versioned documents illustrates the difference between locating the right passage and using the version in force.",
+      "industry": "Which version of a revised rule applied on the day?"
+    }
+  },
+  "B0": {
+    "id": "B0",
+    "refs": [
+      "M2",
+      "02"
+    ],
+    "zh": {
+      "title": "销售记录与真实需求",
+      "question": "同样卖了六本，需求一样吗？",
+      "captions": [
+        "周一中午卖完，后来有人空手离开",
+        "周二卖了六本，关门时还有库存"
+      ],
+      "takeaway": "卖光以后，想买的人可能没留下记录。",
+      "explain": "收银机知道卖出了几本，却不知道多少人看到空书架后掉头离开。假设每人只买一本，门店没有预订或补货，能成交的数量最多只到开门时的库存为止。",
+      "example": "周一有 6 本，中午卖完。下午又有 4 位顾客明确想买，只有两位留下电话。我们在这个例子里知道有 10 人想买，收银机只看到 6 笔，加上登记本也只能确认至少 8 人。周二有 10 本，卖出 6 本，剩下 4 本。",
+      "limit": "若把两天都当成“只需 6 本”，周一可能继续缺货。应保存断货时间、到货通知申请和取消记录，注明哪些人可能重复登记。即使如此，仍有人没留下痕迹。",
+      "work": "AWS 的零售预测文档举了缺货的例子。补货员需要知道货架什么时候空了，否则系统可能把“没货可卖”看成“没人想买”。",
+      "industry": "商品卖光了，预测系统怎么处理之后的空白？"
+    },
+    "en": {
+      "title": "Sales and demand",
+      "question": "Six copies sold each day. Same demand?",
+      "captions": [
+        "Monday sold out at noon. Late shoppers left empty-handed.",
+        "Tuesday sold six and still had stock at closing."
+      ],
+      "takeaway": "Sales can miss demand after a stockout.",
+      "explain": "The till records purchases. Someone who walks away from an empty shelf may leave no trace. Suppose each person wants one copy and there are no restocks or reservations. Sales cannot exceed opening stock.",
+      "example": "Monday starts with six copies and sells out by noon. Four more shoppers want one, but only two leave contact details. The story tells us demand was ten. The till sees six, and combining distinct requests with sales confirms at least eight. Tuesday starts with ten, sells six and ends with four.",
+      "limit": "Ordering just six for every day can repeat Monday's shortage. Save stockout times, notification requests and cancellations, and check for duplicate requests. Some demand will remain invisible.",
+      "work": "AWS illustrates how stockouts affect forecasts. A buyer needs to know when the shelf emptied. Otherwise the system may mistake a lack of stock for a lack of demand.",
+      "industry": "How does a forecaster handle a stockout?"
+    }
+  },
+  "C0": {
+    "id": "C0",
+    "refs": [
+      "03",
+      "T4"
+    ],
+    "zh": {
+      "title": "商品推荐与点击记录",
+      "question": "上了首页，就更受欢迎吗？",
+      "captions": [
+        "放在角落，很少有人看到",
+        "移到首页，看到的人多了"
+      ],
+      "takeaway": "点击增加，也可能只是位置变了。",
+      "explain": "推荐系统通常先从大量图书中选一批候选，再预测读者会点开哪些书，按分数和其他规则排出书单。有人点了恐龙书，系统下次就可能给它更好的位置。位置又会影响能不能被看见。",
+      "example": "周一，这本书在列表底部，展示 100 次，得到 10 次点击。周二移到首页，展示 500 次，得到 30 次点击。点击数变成三倍，点击率却从 10% 降到 6%。两天看到书的人也可能不同。",
+      "limit": "想知道位置的作用，可以把相似的访问随机分配到两种排版，尽量保持价格和其他内容一致。还要看下单与退货，误点也算一次点击。",
+      "work": "广告系统要在短时间内决定看多少候选、花多少计算给它们打分。书店还要考虑新书能否被看见，以及读者买回家后是否满意。",
+      "industry": "Meta 在一瞬间能比较多少条广告？"
+    },
+    "en": {
+      "title": "Recommendations and clicks",
+      "question": "Did the book get more popular?",
+      "captions": [
+        "A small corner gets few views.",
+        "A front-page spot gets more views."
+      ],
+      "takeaway": "A better position alone can bring more clicks.",
+      "explain": "A recommender usually selects candidates, scores likely interest and applies other rules to order the list. One click on a dinosaur book may help it earn a better spot next time. That spot changes who can see it.",
+      "example": "At the bottom of Monday's list, the book gets 10 clicks from 100 impressions. On Tuesday's front page it gets 30 from 500. Clicks triple while the click rate falls from 10% to 6%. The audiences may also differ.",
+      "limit": "To study placement, randomly assign comparable visits to two layouts while keeping prices and other content stable. Check purchases and returns too. Accidental taps count as clicks.",
+      "work": "Ad systems choose how many candidates to score within a time limit. A bookseller also cares about discovery and satisfaction after purchase.",
+      "industry": "How does Meta decide how many ads to compare?"
+    }
+  },
+  "D0": {
+    "id": "D0",
+    "refs": [
+      "14",
+      "T2"
+    ],
+    "zh": {
+      "title": "图像识别与模型训练",
+      "question": "换张桌子，AI 还认得这本书吗？",
+      "captions": [
+        "训练时，这本书总放在白桌上",
+        "换到深色书架，模型认错了"
+      ],
+      "takeaway": "换个背景再测，看看模型学到了什么。",
+      "explain": "教模型认一本红色月球书。训练时，程序比较模型给各个书名的预测和正确标签，再调整内部的数值。到顾客举起手机时，模型通常用已学到的数值判断这张新照片。",
+      "example": "假设月球书的训练照都在白桌上拍，其他书全在深色书架上拍。白色背景也能帮助模型在训练时答对。把月球书移到深色书架，再把其他书移到白桌，模型就有机会暴露这个问题。",
+      "limit": "只错一次还无法确定原因，也可能是阴影或拍摄角度。固定镜头和灯光，只换背景，拿多本书反复比较，才能知道这个线索影响有多大。",
+      "work": "重庆一家汽车厂用摄像设备检查底盘装配。要把这套办法搬到另一条生产线，还得找来新批次、不同光照下的照片，再看哪些缺陷会漏掉。",
+      "industry": "工厂换了生产线，原来的质检结果还能照搬吗？"
+    },
+    "en": {
+      "title": "Training an image classifier",
+      "question": "Does it recognize the book or the table?",
+      "captions": [
+        "Training photos always show this book on white.",
+        "On a dark shelf the model gets it wrong."
+      ],
+      "takeaway": "Test the same book against new backgrounds.",
+      "explain": "Train a model to recognize a red Moon book. The training program compares scores for possible titles with the correct label and adjusts internal numbers. When a customer takes a new photo, the model normally uses the values it has already learned.",
+      "example": "Suppose every training photo of this title shows a white table, while all other books sit on dark shelves. Background color is an easy shortcut. Move the Moon book to a dark shelf and put other titles on white to expose it.",
+      "limit": "A single error might also come from shadows or camera angle. Hold lighting and angle steady, vary the background and repeat with several books.",
+      "work": "A car plant in Chongqing uses cameras to inspect chassis assembly. To judge a different production line, test new batches and lighting conditions and count the defects missed there.",
+      "industry": "Would a factory's inspection results carry over to a new line?"
+    }
+  },
+  "F0": {
+    "id": "F0",
+    "refs": [
+      "06",
+      "T7"
+    ],
+    "zh": {
+      "title": "多模态 AI 的输入与输出",
+      "question": "我说“左边那本”，AI 知道是哪本吗？",
+      "captions": [
+        "只听声音，无法确定是哪本",
+        "看到同一画面，才有左右之分"
+      ],
+      "takeaway": "能看图的模型，未必能画图。",
+      "explain": "“左边那本还有吗？”如果助手收到的只有语音，它能听出顾客在问库存，却不知道左边是哪本。文字、声音、图片和视频是不同类型的信息，常被称为不同的模态。模型能接收哪些信息，还取决于应用实际传给了它什么。",
+      "example": "假设同一画面里，左边是红色精装书，右边是蓝色平装书。上传照片后，系统可以先框出左边的书，再读封面、核对版次，最后去查库存。只看到封面而看不到书号时，仍可能弄混两个版本。",
+      "limit": "镜头切换或画面被左右翻转，都可能改变“左边”的意思。让助手先复述“你指的是红色精装本吗”，比直接下单稳妥。",
+      "work": "在厂商的模型说明里，输入和输出要分开读。支持照片输入的对话功能，可能只返回文字或语音，不能据此推断它能画一张新封面。",
+      "industry": "手机能听你说话，也能看到你指的东西吗？"
+    },
+    "en": {
+      "title": "Multimodal AI inputs and outputs",
+      "question": "Which book is “the one on the left”?",
+      "captions": [
+        "Audio alone gives no view of the books.",
+        "With an image, left and right have meaning."
+      ],
+      "takeaway": "Reading an image and creating one are different skills.",
+      "explain": "“Is the one on the left in stock?” Audio conveys the request but never shows the shelf. Text, sound, images and video are different kinds of information, often called modalities. What the app actually sends matters as much as what a model accepts.",
+      "example": "A photo shows a red hardback on the left and blue paperback on the right. The system can locate the left book, read the cover, identify the edition and check stock. A missing identifier may leave two editions indistinguishable.",
+      "limit": "A mirrored camera view can reverse left and right. Confirm “Do you mean the red hardback?” before placing a hold.",
+      "work": "Read input and output specifications separately. An assistant that takes photographs as input may return only speech or text. Creating a new cover needs an image output capability.",
+      "industry": "Can a voice assistant see what you point at?"
+    }
+  },
+  "H0": {
+    "id": "H0",
+    "refs": [
+      "08",
+      "01",
+      "T18"
+    ],
+    "zh": {
+      "title": "AI 智能体与操作结果",
+      "question": "助手说订好了，订单在哪儿？",
+      "captions": [
+        "聊天里说“已预订”",
+        "请求发出，却没有回音",
+        "查到有效订单，才能确认成功"
+      ],
+      "takeaway": "先查原订单，别急着再订一次。",
+      "explain": "智能体是一种能根据目标选择下一步、调用软件工具、再看结果的系统。发出文字和提交预订是两种操作。即使助手已经把请求发出去，门店也可能拒绝，或者办成了却没能把回执送回来。",
+      "example": "你在 14:00 点了预订。门店保存订单，网络却断了。手机显示“等待超时”。重新联网后，先按原来的请求编号查询。如果查到同一门店、同一本书的有效记录，就把原取书码补给你。查不到时先说明状态未明。",
+      "limit": "超时只说明规定时间内没收到答复。直接重下单可能多占一本。系统可以让同一请求编号只生效一次，但要看门店是否支持这种处理。",
+      "work": "编程助手也是如此。收到修复任务、写出改动、自动检查通过、维护者接受改动，是四个不同的进度。",
+      "industry": "请 Copilot 修一下，代码就能上线了吗？"
+    },
+    "en": {
+      "title": "AI agents and confirmations",
+      "question": "Did the hold really go through?",
+      "captions": [
+        "The assistant says it did.",
+        "The request goes out. No reply arrives.",
+        "The store finds an active reservation."
+      ],
+      "takeaway": "Check the first request before trying again.",
+      "explain": "An AI agent can choose a step, call a software tool and use the result to decide what to do next. Sending text and placing a hold are separate actions. Even a submitted request may be rejected or succeed without a reply.",
+      "example": "At 2 PM you tap Reserve. The store saves the order, but the connection drops before confirmation. On reconnecting, the app looks up the original request ID. If it finds an active hold for the right book and branch, it retrieves the pickup code. Otherwise it reports uncertainty.",
+      "limit": "A timeout only means no reply arrived by the deadline. A fresh order could reserve two copies. Some services can recognize repeated requests by ID and apply each only once.",
+      "work": "A coding assistant also has distinct milestones. Accepting a task, proposing a patch, passing checks and getting the change accepted are separate events.",
+      "industry": "Does a request to Copilot mean a fix is ready to ship?"
+    }
+  },
+  "I0": {
+    "id": "I0",
+    "refs": [
+      "09"
+    ],
+    "zh": {
+      "title": "机器人的感知与动作",
+      "question": "机器人怎样拿稳一本薄书？",
+      "captions": [
+        "相机找到书的位置",
+        "手指接触书，传感器测量力度",
+        "书往下滑，夹爪调整力度"
+      ],
+      "takeaway": "边感知边调整，才能拿得稳。",
+      "explain": "图中的“手指”指夹爪两侧的接触面。机器人从相机画面估计书的位置，再让夹爪靠近。碰到书以后，夹爪上的传感器可以测量接触力。有的系统还能通过视觉或触觉发现滑动。控制器根据新读数调整动作，这种做法叫反馈控制。",
+      "example": "想象一本很薄的画册。夹爪轻轻合上，试着提起一点。书向下滑，控制器就在允许范围内略微收紧，再看书是否稳定。如果已经达到限制还在滑，就把书放回，换个抓法或请人处理。",
+      "limit": "用力太小会滑落，太大又可能压坏书角。封面从粗纸换成光滑塑封后，即使重量没变，原来的动作也可能失效。",
+      "work": "亚马逊公布了仓库机器人利用接触和力度信息取放物品的案例。这里用画册解释动作怎样修正，具体控制程序是教学设想。",
+      "industry": "亚马逊仓库里的机器人怎么知道碰到了货物？"
+    },
+    "en": {
+      "title": "How robots sense and act",
+      "question": "How does a robot hold a thin book?",
+      "captions": [
+        "A camera locates the book.",
+        "Sensors measure contact force.",
+        "The book slips. The gripper adjusts."
+      ],
+      "takeaway": "Fresh feedback guides each correction.",
+      "explain": "A camera estimates a book's position and the gripper approaches. Sensors measure force after contact. Vision or touch may reveal a slip. Using new measurements to correct motion is called feedback control.",
+      "example": "For a thin art book, the gripper closes gently and lifts a little. If the book slips, the controller tightens within a limit and checks again. Continued slipping at that limit calls for setting the book down, changing grip or asking for help.",
+      "limit": "Too little force lets the book fall. Too much can crush a corner. A glossy wrapper can change friction even when the weight stays the same.",
+      "work": "Amazon describes contact and force sensing for warehouse handling. This art-book sequence illustrates the principle with a hypothetical controller.",
+      "industry": "How does Amazon’s warehouse robot sense contact?"
+    }
+  },
+  "J0": {
+    "id": "J0",
+    "refs": [
+      "14",
+      "T1"
+    ],
+    "zh": {
+      "title": "准确率与漏检",
+      "question": "答对了 99 次，为什么还不够？",
+      "captions": [
+        "100 本书，只有 1 本破损",
+        "全部判为完好，准确率 99%",
+        "唯一的破损书也被放行了"
+      ],
+      "takeaway": "还要看有多少破损书没被发现。",
+      "explain": "假设质检员拆箱逐本核实，确认 99 本完好，1 本破损。系统把每本都判成完好。问它总共答对几次，答案是 99 次。问它找出了几本坏书，答案却是 0 本。两个问题用的分母不同。",
+      "example": "准确率看全部判断，99 ÷ 100 = 99%。把破损当成要找的目标，召回率看实际破损中找出了多少，0 ÷ 1 = 0%。另一套系统找到那本坏书，同时错拦了 4 本好书，准确率只有 96%，但坏书被拦下了。",
+      "limit": "后一套要复核 5 本，值得吗？看复核成本和漏发坏书的代价。只遇到一本坏书也太少，应该收集更多种破损，另留一批没参与调试的样品再比较。",
+      "work": "阅读工厂质检报道时，除了问检查了几件，还要追问谁核实了实际缺陷、放行的商品有没有抽查。",
+      "industry": "工厂装了相机，怎么知道还漏了多少？"
+    },
+    "en": {
+      "title": "Accuracy and missed defects",
+      "question": "How can 99% accuracy fail us?",
+      "captions": [
+        "Only 1 of 100 books is damaged.",
+        "Pass every book and get 99% right.",
+        "The only damaged copy slips through."
+      ],
+      "takeaway": "Count how many defects the system catches.",
+      "explain": "An inspector checks every copy and finds 99 intact books and one damaged book. A system passes everything. It gets 99 decisions right and catches zero damaged copies. Those two statements use different denominators.",
+      "example": "Accuracy over all books is 99/100, or 99%. Recall for damage asks how many damaged items were caught. That is 0/1, or 0%. Another system catches the damage but flags four good books as well. It has 96% accuracy and catches the only defect.",
+      "limit": "The second system sends five books to review. Is that worthwhile? Compare review cost with the cost of shipping damage. One defect is far too little evidence for a stable estimate. Test on fresh examples of different defects.",
+      "work": "When reading factory reports, ask who established actual defect counts and whether any items that passed were independently checked.",
+      "industry": "How many defects still slip past factory cameras?"
+    }
+  },
+  "K0": {
+    "id": "K0",
+    "refs": [
+      "06",
+      "13",
+      "T8"
+    ],
+    "zh": {
+      "title": "本地 AI 与云端 AI",
+      "question": "识别书封，照片会离开手机吗？",
+      "captions": [
+        "本地识别：手机直接处理照片",
+        "云端识别：上传照片，服务器处理"
+      ],
+      "takeaway": "先看在哪里处理，再看保存多久。",
+      "explain": "手机上的同一个拍照按钮，背后可能走两条路。第一种，识别模型和书目都在手机里，设备自己完成比对。第二种，应用压缩照片，发到远处的服务器，等服务器查完再显示结果。还可以先在本地读书号，只把号发出去。",
+      "example": "出门前下载好一本离线书目。断网后，手机仍能读出书名，却查不到刚到货的数量。说明这个流程里，识别书名和查实时库存是两个独立步骤。只做一次断网测试不能证明照片从来不会上传。",
+      "limit": "处理地点、是否保存、谁能看到，是三个问题。即使识别在本地进行，联网后应用也可能另行同步照片或日志。拍照时尽量别把读者证和旁人的脸拍进去。",
+      "work": "比较两种工具时，查看功能说明和数据设置，逐项确认哪一步离线可用。公告里提到手机端 AI，也不能代替具体产品的说明。",
+      "industry": "手机上的实时翻译，哪些数据要传出去？"
+    },
+    "en": {
+      "title": "On-device and cloud AI",
+      "question": "Does the photo leave my phone?",
+      "captions": [
+        "On device, the phone processes the photo.",
+        "In the cloud, a server receives the photo."
+      ],
+      "takeaway": "Check where the photo goes and how long it stays.",
+      "explain": "The same camera button could run a local model against an on-device catalog or send a compressed photo to a remote server. A hybrid app might read a book number locally and send only that number.",
+      "example": "Download a catalog before leaving home. Offline, the phone can still identify a title but cannot fetch the latest stock. Identification and live inventory are separate steps. One airplane-mode test cannot prove the photo will never be transmitted.",
+      "limit": "Where processing happens, what is saved and who can see it are separate questions. An app may sync photos or logs later. Keep cards and bystanders out of the frame when possible.",
+      "work": "Check each feature's offline behavior and data settings. A public announcement about mobile AI cannot establish the behavior of a particular app.",
+      "industry": "What leaves the phone during live translation?"
+    }
+  },
+  "L0": {
+    "id": "L0",
+    "refs": [
+      "13",
+      "17",
+      "12"
+    ],
+    "zh": {
+      "title": "AI 产业分工",
+      "question": "顾客免费提问，谁在付钱？",
+      "captions": [
+        "书店按月购买客服软件",
+        "软件公司付费调用模型",
+        "模型服务商租用装有芯片的服务器"
+      ],
+      "takeaway": "沿着账单，看清谁向谁付费。",
+      "explain": "读者在书店网页上免费问了一句。书店每月向软件公司付费，软件公司按用量向模型服务商交钱，模型服务商又租用配有计算芯片的服务器。实际公司可能同时做几件事，书店也可能自己运行模型。",
+      "example": "假设这家书店一个月付 300 元，软件公司为这家店支付了 80 元模型费，模型商又花 35 元租服务器。把三项相加得到 415 元，是把不同环节的交易加在一起。书店实际只付 300 元。软件公司剩的 220 元还要承担开发和客服等费用。",
+      "limit": "先区分顾客、付款方和供应商。服务收入、经营利润和用户获得的好处需要不同证据。要看书店是否划算，得比较用了服务以后实际办成多少事、退货和返工有没有增加。",
+      "work": "公开统计中，提供生成式 AI 服务与接入服务的应用可以分别计数。芯片商的数据中心收入也不能拿来估计某家应用赚了多少。",
+      "industry": "一款模型能支撑多少个应用？"
+    },
+    "en": {
+      "title": "Who pays for AI?",
+      "question": "A customer asks for free. Who pays?",
+      "captions": [
+        "The store pays for support software.",
+        "The app company pays for model access.",
+        "The model provider rents servers with AI chips."
+      ],
+      "takeaway": "Follow the invoices to see who pays whom.",
+      "explain": "A reader asks a question for free. The shop pays a software subscription, the app company pays for model usage and the model provider rents servers with computing chips. One firm might fill several roles, and a shop could also host its own model.",
+      "example": "Suppose the shop pays CNY 300 a month. The app vendor pays CNY 80 for this store's model calls, and the model provider spends CNY 35 on hosting. Adding them gives CNY 415 in transactions across the chain. The shop spent CNY 300. The vendor still has development and support costs to cover from the remaining CNY 220.",
+      "limit": "Separate the user, buyer and suppliers. Revenue, profit and customer benefit need different evidence. For the shop, compare resolved cases, returns and rework with the old process.",
+      "work": "Official statistics may count AI services and downstream apps separately. A chip supplier's data-center revenue also tells us little about a single application's profit.",
+      "industry": "How many apps can use the same model?"
+    }
+  },
+  "A1": {
+    "id": "A1",
+    "refs": [
+      "01",
+      "T3"
+    ],
+    "zh": {
+      "title": "规则程序与机器学习",
+      "question": "退货留言，先检查什么？",
+      "captions": [
+        "订单号要六位，少一位就提示补全",
+        "“我不想要了”可能是取消，也可能是退货"
+      ],
+      "takeaway": "再查发货状态，才能决定下一步。",
+      "explain": "规则程序按人写好的条件检查输入。机器学习从例子中学习输入和答案之间的关系。面对同一条客服留言，判断号码的格式和理解顾客的意思可以交给不同方法。",
+      "example": "本店订单号必须是六位数字。顾客留言“12345，我不想要了”。程序数出只有五位，应该请顾客补全，不能替他添个零。模型判断顾客可能想取消或退货。补全号码、核对订单归属和发货状态后，再问顾客是否确认。",
+      "limit": "六位数字只能说明格式合格。订单可能不存在，顾客也可能只是不要赠品。一条识别结果不足以取消订单。",
+      "work": "把格式检查交给普通程序，可以省下一次模型调用。还要记录用户补充资料的次数和误取消次数，看看整个流程有没有改善。",
+      "industry": "在 AWS 的客服例子里，哪一步用代码就够了？"
+    },
+    "en": {
+      "title": "Rules and machine learning",
+      "question": "How should a store handle “I don't want it”?",
+      "captions": [
+        "A rule checks for six digits in the order number.",
+        "A model spots a possible return or cancellation."
+      ],
+      "takeaway": "Check shipment status before acting.",
+      "explain": "Rules check conditions that people can spell out. Machine learning finds relationships between inputs and answers from examples. A single request can contain both a format check and a judgment about meaning.",
+      "example": "Order IDs here require six digits. A reader writes “12345, I don't want it.” A program counts five digits and asks for the missing information instead of assuming a leading zero. A model suggests cancellation or return. Verify ownership and shipment status before requesting confirmation.",
+      "limit": "Six digits only establish format. The order might not exist. The customer might only want to decline a free gift. Acting on a predicted category alone could cancel the wrong thing.",
+      "work": "A simple rule can save a model call. Also count repeat questions and mistaken cancellations to evaluate the whole workflow.",
+      "industry": "Which support step can AWS handle with a simple rule?"
+    }
+  },
+  "B1": {
+    "id": "B1",
+    "refs": [
+      "12",
+      "T3",
+      "02"
+    ],
+    "zh": {
+      "title": "训练数据与标注",
+      "question": "“书到了，可我明天才回家。”",
+      "captions": [
+        "店员甲猜顾客想改配送时间",
+        "店员乙猜顾客想请人代收"
+      ],
+      "takeaway": "没说清的请求，先标为“待确认”。",
+      "explain": "一条留言加上当时能看到的资料，构成一个训练样本。人给它加的类别叫标签。“顾客想办什么”要看原话，“店员最终怎么办”则要查后续记录。这两种标签回答的问题不同。",
+      "example": "“书到了，可我明天才回家。”甲猜顾客想改配送时间，乙猜想找人代收。两种猜想都有道理，但原话没有明确请求。可以标“待确认”，追问“您希望我们怎么处理包裹？”顾客答“请放到自提点”，再给新一轮留言标上意图。",
+      "limit": "把最后的处理记录提前放进第一轮输入，测试成绩可能虚高。真实来信刚到时，模型还看不到后续对话。",
+      "work": "Target 的礼物导购能查商品资料。轮到书店设计留言分类时，先请两位同事各自标一遍。“给孩子买的”只说了收礼人，没说年龄。两人都不该替顾客猜。",
+      "industry": "顾客只说“给孩子买”，导购还得弄清什么？"
+    },
+    "en": {
+      "title": "Labeling training data",
+      "question": "“My book arrived. I'm away until tomorrow.”",
+      "captions": [
+        "One clerk suspects a delivery change.",
+        "Another thinks a neighbor should collect it."
+      ],
+      "takeaway": "Label unclear requests as needing clarification.",
+      "explain": "A message and the information available at that moment form a training example. A label records the target. Customer intent comes from the message. What staff eventually did may require a later record. These targets answer different questions.",
+      "example": "“My book arrived. I'm away until tomorrow.” One clerk guesses rescheduling, another suggests a neighbor. Keep both guesses and check for an explicit request. If absent, label it unclear. A follow-up reply of “Please leave it at the pickup point” supplies a clear intent for that later turn.",
+      "limit": "Feeding the outcome into the first turn can inflate test results. A live model would never have that future reply.",
+      "work": "Target’s gift finder can consult product information. For the bookshop, ask two staff members to label messages independently. “For my child” tells them who the recipient is, but neither person should invent an age.",
+      "industry": "What else does a gift finder need to know about a child?"
+    }
+  },
+  "C1": {
+    "id": "C1",
+    "refs": [
+      "02",
+      "03",
+      "T3"
+    ],
+    "zh": {
+      "title": "分类、数量预测与聚类",
+      "question": "同一份订单，能回答哪些问题？",
+      "captions": [
+        "分类：这笔订单会退货吗？",
+        "回归：下周预计卖几本？",
+        "聚类：哪些书的销量变化相似？"
+      ],
+      "takeaway": "先想清楚要知道什么，再选方法。",
+      "explain": "一张订单表列着书名、日期、数量和后来的退货情况。分类预测类别，回归估计数值。聚类按指定的相似标准把样本分组，不需要我们事先替每本书指定类别。",
+      "example": "一行代表一笔订单时，可以判断会不会退货。按书和周汇总，可以预测下周平均能卖 8.4 本。把每天的销量排成一行，又可以找出哪些书在周末畅销，哪些书每天卖得差不多。",
+      "limit": "预测 8.4 本不代表应该进 9 本。若架上已有 6 本，还得考虑送货时间和缺货代价。聚类若按绝对销量和按每天占全周的比例来比较，也会分出不同的组。",
+      "work": "零售系统能用分类估计退货风险，用回归安排补货，按相似销售节奏一起备货。先说清要做什么决定，才知道该取表里的哪些数据。",
+      "industry": "导购选商品和仓库备货，需要同样的数据吗？"
+    },
+    "en": {
+      "title": "Classification, regression and clustering",
+      "question": "What can one set of orders tell us?",
+      "captions": [
+        "Classification predicts a return or no return.",
+        "Regression estimates next week's sales.",
+        "Clustering groups books with similar sales patterns."
+      ],
+      "takeaway": "Choose the method to fit the question.",
+      "explain": "The same table holds titles, dates, quantities and eventual returns. Classification predicts a category. Regression estimates a number. Clustering groups examples by similarity without preset group labels for every book.",
+      "example": "Per order, the target might be return or keep. Per title and week, expected sales could be 8.4 copies on average. A seven-day pattern could group weekend bestsellers separately from books that sell steadily.",
+      "limit": "An estimate of 8.4 does not dictate an order for nine. Six copies may already be on hand, and delivery time matters. Clustering daily counts and daily shares of sales can produce different groups.",
+      "work": "Retailers might estimate return risk, forecast sales or group books for replenishment. Each decision changes the data needed from the table.",
+      "industry": "Do gift recommendations and restocking use the same data?"
+    }
+  },
+  "D1": {
+    "id": "D1",
+    "refs": [
+      "14",
+      "04",
+      "T5"
+    ],
+    "zh": {
+      "title": "神经网络的层与权重",
+      "question": "照片里的书脊是怎样被认出来的？",
+      "captions": [
+        "输入层接收像素值",
+        "中间层把边缘和色块组合起来",
+        "权重决定每条线索影响多大"
+      ],
+      "takeaway": "最后给出判断，换张照片还要再验证。",
+      "explain": "把照片放大，可以看到一格格像素。把亮度和颜色记成数，送入神经网络。每一层接收上一层的数，按不同权重相乘、相加，再经过一个非线性函数，例如把负数改成零、正数保留，送给下一层。",
+      "example": "把一小块图像简化成左右两个亮度值 2 和 8。左边乘 −1，右边乘 1，相加得到 6。若两边都是 8，结果就是 0。这组权重会突出从暗到亮的变化。后面的层可以把许多局部变化组合起来，识别书脊的轮廓。",
+      "limit": "这个例子省略了颜色和偏置。真实网络学到的线索未必能直接叫作“书脊”。若每层只做乘加，不加非线性变化，再多层也能合并成一次线性或仿射变换。",
+      "work": "质检模型可能把反光当成划痕。给同一件商品换角度、换光线，观察判断怎样变化，比只看模型结构更有用。",
+      "industry": "工厂的相机拍到了什么，模型又看中了什么？"
+    },
+    "en": {
+      "title": "Neural network layers and weights",
+      "question": "How can a model spot a book spine?",
+      "captions": [
+        "The input layer receives pixel values.",
+        "Hidden layers combine edges and colors.",
+        "Weights control how strongly signals contribute."
+      ],
+      "takeaway": "Test the prediction on new photos.",
+      "explain": "Zoom in and a photo becomes a grid of pixel values. A neural network takes numbers from one layer, multiplies them by weights, adds them and applies a nonlinear function before passing the result on.",
+      "example": "Simplify one patch to brightness values of 2 and 8. Multiply the left by −1 and the right by 1, then add to get 6. Two values of 8 give zero. Those weights emphasize a dark-to-light edge. Later layers can combine local changes into a spine outline.",
+      "limit": "We left out color and bias. Real features may resist a simple name like “book spine.” Without nonlinear steps, repeated weighted sums and offsets collapse into a single affine transformation.",
+      "work": "An inspection model may mistake glare for a scratch. Change lighting and angle for the same item to compare results.",
+      "industry": "Which details in factory images does a model use?"
+    }
+  },
+  "E1": {
+    "id": "E1",
+    "refs": [
+      "05",
+      "T6"
+    ],
+    "zh": {
+      "title": "词元与上下文",
+      "question": "“它有插图吗？”问的是哪本书？",
+      "captions": [
+        "文字先被切成小片段，叫作词元",
+        "保留前一句，知道说的是月球绘本",
+        "前一句被删掉，“它”就没了着落"
+      ],
+      "takeaway": "缺了书名，先追问。",
+      "explain": "分词器按自己的词表把文字切成小片段，叫词元，再换成编号。一个词可能对应一个或多个词元。模型这次能参考的内容称为上下文，其中还可能有系统说明、工具结果和刚查到的资料。",
+      "example": "前一句是“我想找那本月球绘本”，后一句是“它有插图吗？”为便于看图，把后一句示意为“它｜有｜插图｜吗｜？”。如果应用为节省空间删掉第一句，后面这五个示意片段就没有说明“它”指什么。",
+      "limit": "真实切法随分词器而变化。能放进很多文字，也不保证模型会利用好每句话。重新给出书名和版本，往往比重复问“它呢”更有效。",
+      "work": "阿里云给 Qwen4-35B-A3B 标出的上下文容量是 100 万个词元。输入和回答共享这段空间，不能同时用满各自的上限。读一份长报告时，还得给回答留位置。",
+      "industry": "千问能读一百万个词元，还能写多长的回答？"
+    },
+    "en": {
+      "title": "Tokens and context",
+      "question": "“Is it illustrated?” Which book is it?",
+      "captions": [
+        "Text is split into pieces called tokens.",
+        "An earlier message names a book about the Moon.",
+        "Without that message, “it” is unclear."
+      ],
+      "takeaway": "Ask for the title when context is missing.",
+      "explain": "A tokenizer splits text into pieces called tokens and maps each to a number. A word might take one or several tokens. The context available on a particular turn can include instructions, tool results and retrieved passages as well as chat history.",
+      "example": "First the reader says “I'm looking for the Moon picture book.” Then comes “Is it illustrated?” Imagine splitting that into “Is | it | illustrated | ?”. If the app drops the first sentence, the remaining pieces never say what “it” refers to.",
+      "limit": "The actual split varies by tokenizer. A large input limit cannot guarantee that every detail is used correctly. Repeating the title and edition can help.",
+      "work": "Alibaba Cloud lists a one-million-token context window for Qwen4-35B-A3B. A request cannot use the maximum input and maximum output together. Leave space for the reply when you attach a long report.",
+      "industry": "Does a million-token window leave room for a reply?"
+    }
+  },
+  "F1": {
+    "id": "F1",
+    "refs": [
+      "06",
+      "14",
+      "T9"
+    ],
+    "zh": {
+      "title": "图像像素、声音与视频帧",
+      "question": "AI 会漏掉什么细节？",
+      "captions": [
+        "图片缩得太小，书名变模糊",
+        "录音中断，漏掉一个“不”字",
+        "视频抽帧太少，错过翻页瞬间"
+      ],
+      "takeaway": "输入已经缺失的内容，只能猜测。",
+      "explain": "图像把画面分成许多格，每格记录颜色。录音则隔一小段时间记一次声音信号的数值。视频按时间保存一幅幅画面，每幅叫一帧。把连续变化记录为有限个数值，就是采样。",
+      "example": "一段翻书视频每秒有 30 帧，分析程序为了省时间，每秒只看两帧，分别看第 0 秒和第 0.5 秒。若一页纸只在第 0.2 秒到 0.4 秒出现，原片里有这一页，送给模型的两帧却没有。",
+      "limit": "过小的缩略图可能看不清书名。录音里整个“不”字丢失，原因可能是中断，这和采样频率较低造成的失真不同。要找回证据，先查原件还在不在。",
+      "work": "给生产线挑相机，除了清晰度，还要问物体经过镜头多快，程序分析了多少帧。相机的最高帧率不等于最终用于质检的帧率。",
+      "industry": "工厂拍下的画面，质检程序每帧都看吗？"
+    },
+    "en": {
+      "title": "Pixels, audio samples and video frames",
+      "question": "What details can go missing?",
+      "captions": [
+        "A tiny image blurs the title.",
+        "A recording gap drops the word “not.”",
+        "Sparse video frames miss a page turn."
+      ],
+      "takeaway": "AI can only guess what was never recorded.",
+      "explain": "An image records colors on a grid. Audio records signal values at intervals. A video captures a sequence of images called frames. Sampling represents a continuous signal with a finite set of observations.",
+      "example": "A page-turn video contains 30 frames per second. To save work, an analyzer reads two per second, at 0 and 0.5 seconds. A page visible only from 0.2 to 0.4 seconds appears in the recording but never reaches the model.",
+      "limit": "A thumbnail may lose the title. A recording gap can drop “not” entirely. This differs from distortion due to a low sampling rate. Find out whether the original still exists.",
+      "work": "When choosing a camera for a production line, compare how fast an item moves with how many frames the software actually inspects. The camera's maximum frame rate alone cannot tell you.",
+      "industry": "Does an inspection system process every frame?"
+    }
+  },
+  "G1": {
+    "id": "G1",
+    "refs": [
+      "02",
+      "T4"
+    ],
+    "zh": {
+      "title": "关键词搜索与语义搜索",
+      "question": "记不清书名，怎么找那本书？",
+      "captions": [
+        "记得书号，直接查编号",
+        "只记得月球探险，就按意思找"
+      ],
+      "takeaway": "找到相似的书，再核对作者和版本。",
+      "explain": "碰到书号，优先去书号字段精确查找。只有一句模糊描述时，关键词搜索会找相同或相近的词，语义搜索则把问题和书籍简介都转换成一组数，按意思的接近程度找候选。",
+      "example": "读者只记得“小时候看的月球探险故事”。书目里一本叫《月面旅行》，简介写“少年登上月球”，另一本是《月球探险设备手册》。前者可能更符合故事的要求，后者却能完整匹配“月球探险”四个字。两本书名都是虚构的。",
+      "limit": "先合并两种搜索结果，追问出版年代、封面和主角，再核对作者、书号与版次。如果记错的是书号，完全匹配也会把人带到另一本书。",
+      "work": "零售导购还要核对年龄、配件能否搭配等关系。相似程度适合缩小范围，明确要求则要逐项核查。",
+      "industry": "Target 怎样找出可以搭配的商品？"
+    },
+    "en": {
+      "title": "Keyword and semantic search",
+      "question": "How do you find a book you barely remember?",
+      "captions": [
+        "Have its book number? Look it up directly.",
+        "Remember a moon voyage? Search by meaning."
+      ],
+      "takeaway": "Check the author and edition before choosing.",
+      "explain": "When you know an identifier, use an exact match in the identifier field. Keyword search matches words. Semantic search represents a query and descriptions as numbers, then finds candidates with related meanings.",
+      "example": "A reader recalls “a childhood Moon exploration story.” Imagine a novel titled Lunar Voyage about a teenager on the Moon and a Moon Exploration Equipment Manual. The manual matches the exact phrase. The novel may better match the intent. Both titles are fictional.",
+      "limit": "Merge candidates, ask about publication year, cover and characters, then verify author, identifier and edition. A misremembered ID can send even an exact lookup to the wrong book.",
+      "work": "Retail discovery also checks age guidance and accessory compatibility. Similarity narrows the field. Explicit requirements deserve separate checks.",
+      "industry": "How does Target find products that go together?"
+    }
+  },
+  "H1": {
+    "id": "H1",
+    "refs": [
+      "01",
+      "11",
+      "T23"
+    ],
+    "zh": {
+      "title": "工具调用与操作权限",
+      "question": "“帮我留两本到明晚。”",
+      "captions": [
+        "缺书名，先问清是哪本",
+        "填好书号、数量和到期时间",
+        "系统检查权限和库存，再提交"
+      ],
+      "takeaway": "能提出请求，不代表有权执行。",
+      "explain": "模型可以把一句话整理成给软件的请求。软件事先说明工具叫什么、必填哪些信息、各自能填什么。应用要检查这些信息，还要用当前登录身份判断顾客能做什么。",
+      "example": "“替我留两本到明晚。”先问书名、版次和门店。假设今天是 12 月 12 日，双方确认明晚指当地时间 12 月 13 日 20:00。应用把商品编号 B17、数量 2、门店和截止时间交给预订系统。系统核对每人限额和实时库存，受理后返回记录。",
+      "limit": "假如只剩一本，不能自作主张改成一本。顾客填了别人的会员号，也不能据此查看别人的订单。能读库存和能改库存应该分别授权。",
+      "work": "企业接入 AI 工具时，除了检查字段，还要记录谁要求执行、谁批准、实际改了什么。模型访问权限和业务操作权限分别管理。",
+      "industry": "员工能用 AI，就能让它替顾客退货吗？"
+    },
+    "en": {
+      "title": "Tool calls and permissions",
+      "question": "“Hold two copies until tomorrow evening.”",
+      "captions": [
+        "First ask which book.",
+        "Fill in the book ID, quantity and expiry.",
+        "The system checks access and stock before saving."
+      ],
+      "takeaway": "A request still needs authorization.",
+      "explain": "A model can turn a sentence into a structured request. The application describes the tool, required fields and allowed values. It verifies those fields and checks what the signed-in user may do.",
+      "example": "“Hold two copies until tomorrow evening.” Ask for title, edition and branch. Suppose it is December 12 and both parties agree on 8 PM local time on December 13. Send item B17, quantity two, branch and expiry. The reservation system checks limits and live stock, then returns a record if accepted.",
+      "limit": "If only one copy remains, ask before changing the quantity. Typing another person's membership number should never grant access to their orders. Reading stock and changing it need separate permissions.",
+      "work": "Record who requested the action, who approved it and what changed. Access to a model and permission to perform a business operation are separate controls.",
+      "industry": "Can every staff member with AI access issue refunds?"
+    }
+  },
+  "I1": {
+    "id": "I1",
+    "refs": [
+      "09",
+      "M5",
+      "T10"
+    ],
+    "zh": {
+      "title": "状态、行动与奖励",
+      "question": "机器人为什么总是急着放书？",
+      "captions": [
+        "状态：书还悬在箱子上方",
+        "行动：直接松手或轻轻放下",
+        "只奖速度，摔坏书也可能得高分"
+      ],
+      "takeaway": "把书是否完好也算进奖励。",
+      "explain": "强化学习里，系统根据当前情况选择行动，从结果得到奖励，再从多次尝试中调整选择办法。这套选择办法叫策略。为了让机器人练习放书，先在模拟环境里描述书离箱底多远、夹爪有多紧、书是否正在滑动。",
+      "example": "假设快放一次得 3 分，轻放一次得 2 分。只按速度给分，快放更合算。现在每压坏一本扣 5 分。若快放这次损坏书角，得 3 − 5 = −2 分。轻放且完好，得 2 分。选择改变，原因是计分办法变了。",
+      "limit": "一次摔坏不能说明每次都会坏。实际比较要看很多次的平均结果。若根本没有检查书角的办法，扣分规则写得再好也可能落空。",
+      "work": "仓库里的力度传感器帮助控制动作。机器人能感知接触，并不能说明它一定采用了本例中的强化学习方法。",
+      "industry": "亚马逊公开了机器人的哪些做法？"
+    },
+    "en": {
+      "title": "States, actions and rewards",
+      "question": "Why might a robot rush?",
+      "captions": [
+        "State: a book hangs above the box.",
+        "Action: drop it or lower it gently.",
+        "Reward speed alone and a damaged book may score well."
+      ],
+      "takeaway": "Reward safe delivery too.",
+      "explain": "In reinforcement learning, a system chooses actions, gets rewards and improves its way of choosing over repeated trials. This way of choosing is a policy. A packing simulation can track height, grip and slip.",
+      "example": "Give a fast release three points and a gentle release two. Speed alone favors the fast move. Now subtract five for damage. A fast drop that dents a corner earns 3 − 5 = −2. A gentle, safe placement earns two.",
+      "limit": "One damaged book does not tell us the long-run rate. Compare results over many trials. A penalty is ineffective if no one can detect damaged corners.",
+      "work": "Force sensing can guide a warehouse robot. The presence of sensors does not tell us that a commercial robot learned through this particular reward scheme.",
+      "industry": "What has Amazon disclosed about training and handling?"
+    }
+  },
+  "J1": {
+    "id": "J1",
+    "refs": [
+      "14",
+      "T1"
+    ],
+    "zh": {
+      "title": "误报、漏报与判断标准",
+      "question": "检查得更严，会有什么代价？",
+      "captions": [
+        "门槛高：轻微破损可能漏掉",
+        "门槛低：完好的书也可能报警"
+      ],
+      "takeaway": "少漏掉一本，可能要多查好几本。",
+      "explain": "系统给每本书打一个破损分，越高越可疑。店员先决定从多少分开始拦下来检查。把这条线叫作阈值。阈值降低，更多书会报警，其中可能既有真正的破损，也有完好的书。",
+      "example": "六本书里，破损的两本得 90、55 分，完好的四本得 70、50、30、10 分。分数达到门槛就检查。这里的分数只用来排序，不能直接当成破损概率。门槛 80 分，拦下 1 本坏书，漏掉 1 本。降到 50 分，拦下 2 本坏书和 2 本好书，漏掉 0 本。",
+      "limit": "在 50 分这档，四种结果是正确报警 2、误报 2、正确放行 2、漏报 0。四本要复查，只有一半真坏了。调门槛没有改善模型给书排序的能力，只改变了谁会被检查。",
+      "work": "店里一天只能复核两本。把门槛降到 50 分，这批书就要查四本。剩下两本由谁来查？要决定门槛，得把漏掉坏书的损失和店员能查多少本放在一起看。",
+      "industry": "要算清质检多花了多少人力，还缺哪些数字？"
+    },
+    "en": {
+      "title": "False alarms and missed defects",
+      "question": "What changes when we lower the alert threshold?",
+      "captions": [
+        "High threshold: slight damage may go unnoticed.",
+        "Low threshold: intact books may trigger alerts."
+      ],
+      "takeaway": "Catching more defects can mean more manual checks.",
+      "explain": "Give each copy a damage score. The threshold is the lowest score sent for inspection. Lower it and more books trigger alerts, including some intact ones.",
+      "example": "Two damaged books score 90 and 55. Four intact books score 70, 50, 30 and 10. At a threshold of 80 inclusive, one damaged book is caught and one missed. At 50, both damaged copies and two intact copies are flagged.",
+      "limit": "At 50 the four outcomes are two true alerts, two false alerts, two correct passes and zero misses. Only half of the four flagged books are damaged. Moving the threshold leaves the ranking unchanged.",
+      "work": "The shop can review two copies a day. A threshold of 50 flags four. Who checks the other two? The choice depends on both the cost of a miss and how much time staff have.",
+      "industry": "What would it take to measure the extra review work?"
+    }
+  },
+  "K1": {
+    "id": "K1",
+    "refs": [
+      "05",
+      "17",
+      "T11"
+    ],
+    "zh": {
+      "title": "算力、内存与显存",
+      "question": "模型装得下，回答就一定快吗？",
+      "captions": [
+        "内存和显存存放模型与临时数据",
+        "计算芯片还要等数据送来"
+      ],
+      "takeaway": "数据传得慢，算得再快也得等。",
+      "explain": "模型运行时，芯片要反复读取训练学到的数值，也要存下中间计算结果。普通内存供电脑运行程序使用。独立显卡通常还带显存，方便图形处理器快速读写。有些设备由不同芯片共享一块内存。",
+      "example": "假设一个模型有 10 亿个参数，每个用 2 字节存放。仅参数就要 20 亿字节，按十进制约 2 GB。若改成平均 1 字节，理想情况下约 1 GB。实际还要放临时数据、缓存和少量额外信息。",
+      "limit": "装得下只是第一关。如果一次运算要读 2 GB，能持续传输 100 GB 每秒，仅读取就至少要 0.02 秒。这里假设数据确实都要搬一次，未计算排队、重复利用或计算重叠。",
+      "work": "有些模型每步只调用一部分网络。判断电脑是否合用，既要看整套模型怎么存，还要实测同样长度问题的响应时间。",
+      "industry": "为什么只用到模型的一部分，电脑还是装不下？"
+    },
+    "en": {
+      "title": "Compute, memory and video memory",
+      "question": "If a model fits, will it run fast?",
+      "captions": [
+        "Memory holds weights and temporary data.",
+        "The chip needs those data to compute."
+      ],
+      "takeaway": "Slow transfers can leave a fast chip waiting.",
+      "explain": "A processor repeatedly reads learned values and stores intermediate results. System RAM supports programs. A discrete graphics card usually has its own video memory, or VRAM. Some devices share one memory pool across processors.",
+      "example": "One billion parameters stored at two bytes each take two billion bytes, about 2 GB in decimal units. One byte each would ideally reduce this to 1 GB. Temporary results, caches and extra information also take space.",
+      "limit": "If a step must read 2 GB at a sustained 100 GB per second, that transfer alone takes at least 0.02 seconds. This assumes the entire read is needed once. Actual runs can reuse data or overlap transfers with computation.",
+      "work": "Some models activate only part of the network per step. Check how the full model is stored, then measure response time on comparable questions.",
+      "industry": "Why might a model use only some weights yet need so much memory?"
+    }
+  },
+  "L1": {
+    "id": "L1",
+    "refs": [
+      "05",
+      "16",
+      "T12"
+    ],
+    "zh": {
+      "title": "开放模型与商业服务",
+      "question": "模型能下载，就能免费开店用吗？",
+      "captions": [
+        "自己运行：准备设备，负责维护",
+        "购买服务：核对用量、费用和数据去向"
+      ],
+      "takeaway": "能否商用，要查对应版本的许可。",
+      "explain": "模型的权重文件保存训练学到的数值。能下载权重、能读程序、能查训练数据的说明、获准用于某项商业活动，是四个不同问题。每一项都要查对应版本的发布说明和许可。",
+      "example": "假设书店有两种方案。自建每月固定花 600 元，每次另花 0.01 元。外购没有固定费，每次 0.04 元。每月 1 万次，自建 700 元，外购 400 元。每月 2 万次，两者都是 800 元。",
+      "limit": "这个交点只有在两种服务的质量、速度相当，固定费用已包括运维且没有阶梯价格时才有意义。还要比较数据处理、停机恢复和升级工作。金额全是假设。",
+      "work": "阿里云有一次停用了旧模型，沿用旧名称的请求依然能得到回答，背后换了模型，计费规则也变了。订服务之前，先弄清版本变更会怎么通知，再看能否把业务迁走。",
+      "industry": "模型停服后，原来的请求还能用吗？"
+    },
+    "en": {
+      "title": "Open models and hosted services",
+      "question": "Does a download mean free business use?",
+      "captions": [
+        "Self-hosting needs hardware and upkeep.",
+        "A hosted service has usage fees and data policies."
+      ],
+      "takeaway": "Check the license for the exact version.",
+      "explain": "A weights file contains numbers learned during training. Downloading weights, reading code, obtaining information about training data and having permission for a business use are separate questions. Check the release and license for each version.",
+      "example": "Suppose self-hosting costs CNY 600 monthly plus CNY 0.01 per call. Hosted access costs CNY 0.04 per call with no base fee. At 10,000 calls the bills are CNY 700 and CNY 400. At 20,000 calls both are CNY 800.",
+      "limit": "This break-even point assumes comparable service quality, maintenance included in fixed costs and no volume pricing. Compare data handling, outages and upgrades too. All prices are hypothetical.",
+      "work": "When Alibaba Cloud retired one preview model, the same request still worked. A different model answered under a new billing rule. Check how the provider handles version changes and whether your service can move elsewhere.",
+      "industry": "What can happen when a model is retired?"
+    }
+  },
+  "A2": {
+    "id": "A2",
+    "refs": [
+      "M3",
+      "T13",
+      "09"
+    ],
+    "zh": {
+      "title": "搜索与路线规划",
+      "question": "看起来更近的路，真的更快吗？",
+      "captions": [
+        "走小巷要 5 分钟，走大街要 8 分钟",
+        "小巷封路，绕行多花 6 分钟"
+      ],
+      "takeaway": "现在走大街更快，出发前要重算。",
+      "explain": "把街口看成一个个位置，把两处之间的通行时间记在路段上。搜索程序要知道现在在哪里、能去哪里、每一步花多久，以及怎样算到达。走过的时间叫累计代价。猜测还要多久，可以帮助决定先看哪条路。",
+      "example": "小巷前段 2 分钟，后段 3 分钟，全程 5 分钟。大街前段 3 分钟，后段 5 分钟，全程 8 分钟。出发前得知小巷后段施工，绕行要多花 6 分钟。现在走小巷要 11 分钟，大街只需 8 分钟。",
+      "limit": "按已经走过的时间从小到大找，和把已花时间加上剩余时间估计再找，检查路口的顺序可能不同。后者称为 A* 搜索。要保证最短时间，估计不能高估，程序也要在发现更短路线时正确更新记录。",
+      "work": "地图上的直线距离除以允许的最高速度可以给出乐观估计。光靠语言模型编一段行程，无法知道临时封路，规划工具还要读取道路状态。",
+      "industry": "出行规划工具怎样知道行程走得通？"
+    },
+    "en": {
+      "title": "Search and route planning",
+      "question": "Is the nearest route the fastest?",
+      "captions": [
+        "The alley takes 5 minutes. Main Street takes 8.",
+        "The alley closes. Its detour adds 6 minutes."
+      ],
+      "takeaway": "Now Main Street wins. Update the route.",
+      "explain": "Represent intersections as states and travel times as edge costs. A search needs a start, legal moves, costs and a goal. Time already spent is the path cost. Estimating remaining time can guide what to inspect first.",
+      "example": "The alley takes 2 + 3 = 5 minutes. Main Street takes 3 + 5 = 8. Before departure, construction adds six minutes to the alley. It now takes 11 minutes, so Main Street wins at eight.",
+      "limit": "Uniform-cost search considers accumulated cost. A* adds an estimate of remaining cost. With nonnegative travel times, an estimate that never overshoots and correct updates when better paths appear, A* can preserve optimality.",
+      "work": "Straight-line distance divided by a genuine speed upper bound gives an optimistic time estimate. An itinerary generator also needs current road data to notice closures.",
+      "industry": "How does a travel planner check whether a trip is feasible?"
+    }
+  },
+  "B2": {
+    "id": "B2",
+    "refs": [
+      "18",
+      "12"
+    ],
+    "zh": {
+      "title": "抽样与选择偏差",
+      "question": "好评率九成，顾客都满意吗？",
+      "captions": [
+        "100 位顾客中，20 位写了评价",
+        "其中 18 位给了好评",
+        "另外 80 位怎么想，我们还不知道"
+      ],
+      "takeaway": "九成好评，只能代表这批评价。",
+      "explain": "店长想知道全体顾客是否满意，手里却只有主动写评价的人。这两群人可能不同。特别高兴或特别失望的顾客都可能更愿意发声。如果参与意愿与答案有关，结果就会偏，这叫选择偏差。",
+      "example": "100 人里 20 人评价，18 人好评，2 人差评。评价率为 20 ÷ 100 = 20%，好评率为 18 ÷ 20 = 90%。先假设好评就代表满意，差评代表不满意。若其余 80 人都不满意，整体满意率是 18%。若都满意，就是 98%。",
+      "limit": "18% 到 98% 是只靠现有记录能确定的最宽范围，不是置信区间。想缩小范围，可从没评价的人里随机抽样回访，记录仍不愿回答的人数，并注意不同时间和渠道。",
+      "work": "研究 AI 是否让员工提速，也要看谁愿意被分到暂时不用 AI 的那一组。主动报名者可能和已经高度依赖工具的人不同。",
+      "industry": "愿意参加 AI 实验的人，能代表所有程序员吗？"
+    },
+    "en": {
+      "title": "Sampling and selection bias",
+      "question": "Do 90% positive reviews mean happy customers?",
+      "captions": [
+        "Of 100 customers, 20 leave a review.",
+        "18 of those reviews are positive.",
+        "We don't know what the other 80 think."
+      ],
+      "takeaway": "The 90% applies to reviewers.",
+      "explain": "The manager wants to know how all shoppers feel but observes volunteers. Delighted and disappointed readers may be especially likely to speak up. If participation depends on the answer, selection bias can follow.",
+      "example": "Of 100 shoppers, 20 respond. Eighteen reviews are positive and two negative. The response rate is 20/100 = 20%. The positive share is 18/20 = 90%. Assume reviews reflect satisfaction exactly. If all 80 silent readers are dissatisfied, the overall rate is 18%. If all are satisfied, it is 98%.",
+      "limit": "Those extremes bound what the records allow. They are not a confidence interval. Randomly follow up with some silent shoppers and track who still declines.",
+      "work": "In AI productivity research, ask who is willing to work without AI for a trial. Volunteers may differ from heavy users who decline.",
+      "industry": "Do AI study volunteers represent all developers?"
+    }
+  },
+  "C2": {
+    "id": "C2",
+    "refs": [
+      "T2",
+      "18",
+      "03"
+    ],
+    "zh": {
+      "title": "预测误差与过拟合",
+      "question": "上周全猜对，下周也准吗？",
+      "captions": [
+        "模型甲记住了上周每天的起伏",
+        "模型乙只学到销量在缓慢上升",
+        "遇到新数据，甲反而错得更多"
+      ],
+      "takeaway": "用没见过的数据检验预测。",
+      "explain": "预测能力看的是没见过的数据。若模型连训练记录里偶然的起伏也学了进去，在原数据上表现很好，换到新数据却变差，就可能出现过拟合。要判断它，必须先把后来才出现的记录留出来。",
+      "example": "图中两条线相隔多远，表示两种预测分歧多大。要判断谁更准，还得看实际销量。把上周简化成连续三天，销量依次为 4、8、6 本。甲记住了这三个数字，这周照搬。乙预测每天比前一天多卖一本，给出 5、6、7 本。本周相同三天的实际销量是 5、6、7。上周甲平均差 0 本，乙平均差 4 ÷ 3 本。本周正好反过来。",
+      "limit": "计算时先取每一天误差的绝对值，再求平均，避免高估和低估互相抵消。这个例子故意让乙猜中。再过几周，若每周都有同样促销，重复的波动也可能是真规律。",
+      "work": "做补货预测，应按时间滚动检验，并标明促销和断货日期。若反复用同一周挑模型，还需留一段从没参与挑选的记录作最终检查。",
+      "industry": "用去年的数据做测试，放到今年还准吗？"
+    },
+    "en": {
+      "title": "Prediction errors and overfitting",
+      "question": "Perfect last week. What about next week?",
+      "captions": [
+        "Model A fits every bump in last week's sales.",
+        "Model B learns a gentle upward trend.",
+        "On new data, A makes larger errors."
+      ],
+      "takeaway": "Test predictions on unseen data.",
+      "explain": "A model can learn accidental fluctuations in training data. A close fit there and larger errors on fresh examples can indicate overfitting. Reserve later records before making comparisons.",
+      "example": "The gap between the lines shows disagreement. To measure errors, compare each line to actual sales. Compress last week into three days with 4, 8 and 6 sales. Model A memorizes and repeats them. Model B uses a rising line, giving 5, 6 and 7. This week's actual sales are 5, 6 and 7. Last week A's average absolute error was zero and B's was 4/3 copies. This week the results reverse.",
+      "limit": "Take absolute differences before averaging so positive and negative errors cannot cancel. The example deliberately favors B. Repeated promotions could make a recurring bump a real pattern.",
+      "work": "Evaluate replenishment forecasts over successive time windows and mark promotions and stockouts. If one week guided model selection, keep another untouched period for the final check.",
+      "industry": "Can last year's data tell us how a model will perform now?"
+    }
+  },
+  "D2": {
+    "id": "D2",
+    "refs": [
+      "T5",
+      "T14",
+      "04"
+    ],
+    "zh": {
+      "title": "损失函数与反向传播",
+      "question": "模型猜错了，怎样知道该改哪里？",
+      "captions": [
+        "向前算：预测为 2，目标是 4",
+        "算损失：误差平方的一半是 2",
+        "反向算：每个权重怎样影响损失"
+      ],
+      "takeaway": "根据梯度调整权重，再算一次。",
+      "explain": "假设用一个数预测销量。输入 x 为 2，权重 w 为 1，预测值就是 x 乘 w，得到 2。正确答案是 4。把预测减去答案，误差为 −2。把误差平方再除以 2，得到损失 2。损失是衡量这次预测有多差的数。",
+      "example": "先问预测变化一点，损失怎么变？在当前点，损失对预测的变化率为 −2。再问权重变化一点，预测怎么变？变化率是输入 2。把两段相乘，得到损失对权重的梯度 −4。这就是链式法则在这条连接上的作用。梯度为负，表示在这个位置稍微增大权重，损失会下降。",
+      "limit": "反向传播负责算梯度，更新权重由优化方法完成。步长取 0.1，新权重是 1 − 0.1 × (−4) = 1.4。再向前算一次，预测 2.8，损失 0.72。步长过大可能越过合适的位置。",
+      "work": "实际训练会把很多条连接和样本的影响合起来。一次损失下降只表示这个例子改善了，下一批数据仍要单独检验。",
+      "industry": "Meta 怎么把大模型学到的东西用在广告推荐里？"
+    },
+    "en": {
+      "title": "Loss and backpropagation",
+      "question": "How does a model know what to change?",
+      "captions": [
+        "Forward pass: prediction 2, target 4",
+        "Loss: half the squared error is 2.",
+        "Backward pass: find each weight's effect on loss."
+      ],
+      "takeaway": "Update the weights using gradients. Repeat.",
+      "explain": "Consider one input x = 2 and a weight w = 1. The prediction x times w is 2. The target is 4, so prediction minus target is −2. Half the squared error is 2. This loss measures how far off the prediction was.",
+      "example": "How sensitive is the loss to the prediction here? Its derivative is −2. How sensitive is the prediction to the weight? Its derivative is the input, 2. Multiplying these local derivatives gives −4, the loss gradient with respect to the weight. That is the chain rule. The negative sign means that a small increase in this weight will lower the loss here.",
+      "limit": "Backpropagation computes gradients. An optimizer applies an update. With a step size of 0.1, the new weight is 1 − 0.1 × (−4) = 1.4. Another forward pass gives 2.8 and loss 0.72. A large step could overshoot.",
+      "work": "Real training combines contributions from many paths and examples. A lower loss on this example still needs checking against fresh data.",
+      "industry": "How does Meta pass what a large model learns to ad systems?"
+    }
+  },
+  "F2": {
+    "id": "F2",
+    "refs": [
+      "T7",
+      "02"
+    ],
+    "zh": {
+      "title": "图文匹配与向量表示",
+      "question": "搜“月球探险”，为什么找到了旧版？",
+      "captions": [
+        "把文字和封面分别变成一组数",
+        "比较两组数，找出内容相近的书",
+        "新旧两版都画着月球"
+      ],
+      "takeaway": "主题相似，版本还要看书号。",
+      "explain": "图像编码器把封面变成一排数字，文字编码器把搜索词也变成一排数字，这样的数字序列叫向量。用配对的图片和文字训练时，可以让匹配的组合更接近，让不匹配的组合更远。查询时就能比较两种不同输入。",
+      "example": "为便于手算，假设向量都已缩放到长度 1。“月球探险”是 (1, 0)，旧版封面是 (1, 0)，新版是 (0.8, 0.6)。对应位置相乘再相加，叫点积。旧版得 1，新版得 0.8。旧版更靠前，但你要的是最新版。",
+      "limit": "点积在这里可以比较方向，因为三个向量都已归一化。分数 0.8 不能读成“有八成概率正确”。真实向量通常有更多维度，单个数也未必表示某个可命名的特征。",
+      "work": "门店可以先用相似度找候选，再按出版年份、书号和库存筛选。有明确的版次要求，要保留在查询条件里。",
+      "industry": "找礼物时，为什么还要查商品之间的关系？"
+    },
+    "en": {
+      "title": "Matching images and text with vectors",
+      "question": "Why did a Moon search find an older edition?",
+      "captions": [
+        "Turn the words and each cover into vectors.",
+        "Compare vectors for a close match.",
+        "Both editions show the Moon."
+      ],
+      "takeaway": "Check the book number to verify the edition.",
+      "explain": "An image encoder turns a cover into a list of numbers called a vector. A text encoder does the same for a query. Training on paired examples can pull matching representations closer and push mismatches apart, allowing cross-modal search.",
+      "example": "Use unit-length vectors for a tiny example. “Moon adventure” is (1, 0). The old cover is (1, 0) and the new one is (0.8, 0.6). Multiply corresponding entries and add them. This dot product gives 1 for the old cover and 0.8 for the new one. The old edition ranks first even if the reader needs the latest.",
+      "limit": "Because the vectors have unit length, the dot product compares direction. A score of 0.8 is no guarantee of an 80% chance of correctness. Real vectors have many dimensions.",
+      "work": "Use similarity to find candidates. Keep year, identifier and stock as separate filters when the reader needs a specific edition.",
+      "industry": "Why does a gift search need product relationships?"
+    }
+  },
+  "E2": {
+    "id": "E2",
+    "refs": [
+      "T15",
+      "05"
+    ],
+    "zh": {
+      "title": "注意力机制与 Transformer",
+      "question": "“精装书比平装书重，它更难携带。”",
+      "captions": [
+        "读到“它”，模型会看前面哪些词？",
+        "先用查询和键，算出各个词的分数",
+        "再把分数转成权重，按权重汇总信息"
+      ],
+      "takeaway": "权重高，就能确定“它”指哪本书吗？",
+      "explain": "读到“精装书比平装书重，它更难携带”里的“它”，模型要从前文汇集信息。可以把一个注意力头看成一条独立汇总信息的通道。在这条通道里，当前位置产生查询向量，前面可看的位置各有键向量和值向量。查询和键比较，决定这次从各处取多少信息。值负责提供被取出的内容。",
+      "example": "只看两个候选位置。假设查询与键的点积经过缩放，分别为 ln 3（3 的自然对数）和 0。先取指数，把它们变为正数 3 和 1，再除以总和 4，得到权重 0.75 和 0.25。这一步叫 softmax。把两个值简化成 8 和 4，汇总结果为 0.75 × 8 + 0.25 × 4 = 7。",
+      "limit": "真实模型有许多位置和注意力头，值是一组数。生成文字时还要遮住未来位置。这个算例没有测量真实模型，也不能用某一条权重证明“它”一定指哪本书。",
+      "work": "比较长文档助手时，把关键条件放在不同段落，检查回答能否找对原句。能放下长文档，和能用对其中的条件，需要分别验证。",
+      "industry": "长文放得下，AI 就能看对那一句吗？"
+    },
+    "en": {
+      "title": "Attention in a Transformer",
+      "question": "“The hardback is heavier. It is harder to carry.”",
+      "captions": [
+        "Query: what information does “it” need?",
+        "Keys help score earlier words.",
+        "Values are mixed using the resulting weights."
+      ],
+      "takeaway": "Attention alone cannot prove what “it” means.",
+      "explain": "In “The hardback is heavier than the paperback. It is harder to carry,” the position of “it” can gather information from earlier words. One attention head uses a query at the current position and a key and value at each visible position. Comparing the query with keys determines how much each value contributes.",
+      "example": "Suppose two scaled dot products are ln 3 (the natural logarithm of 3) and 0. Exponentiating gives 3 and 1. Divide by their sum to get weights 0.75 and 0.25. This is softmax. With scalar values 8 and 4, the result is 0.75 × 8 + 0.25 × 4 = 7.",
+      "limit": "Real values are vectors, with many positions and heads. Causal models mask future positions. Our invented weights do not establish what a real model takes “it” to mean.",
+      "work": "Test a document assistant with key conditions in different locations. Accepting a long file and using the right clause are different abilities.",
+      "industry": "Will a long context window help a model use the right sentence?"
+    }
+  },
+  "G2": {
+    "id": "G2",
+    "refs": [
+      "07",
+      "T16"
+    ],
+    "zh": {
+      "title": "文档切分与检索排序",
+      "question": "北店顾客问今天几点关门。",
+      "captions": [
+        "原通知分成两段：仅限南店｜今天六点关门",
+        "搜索只找到“今天六点关门”",
+        "少了店名，就可能把南店的时间当成北店的"
+      ],
+      "takeaway": "每一段都要保留适用门店。",
+      "explain": "搜索系统常把长文切成较短的段落，分别建立索引。有人提问时，先找出可能有用的段落，再依据问题和段落的关系重新排序，只把排在前面的少数片段交给模型。条件和结论一旦被切开，最相关的一句可能恰好不完整。",
+      "example": "通知第一页写“仅限南店，12 月 12 日盘点”，第二页写“今天六点关门”。北店顾客问“今天几点关门”，第二页和问题有许多相同的词。如果系统只送这一页，模型就可能把南店的关门时间当成北店的时间。",
+      "limit": "把门店、日期和文件编号附在每一段上。先过滤掉不适用的材料，再排序。北店没有当天公告时，应说明缺少确认。多取前后相邻段落能保留条件，也会占用更多阅读空间。",
+      "work": "排查时先看检索清单。若其中从未出现北店的有效资料，先查资料收集和检索。若资料已经在回答前提供，才继续查模型如何使用。",
+      "industry": "文件找对了，怎么还会引用过期的内容？"
+    },
+    "en": {
+      "title": "Document chunks and search ranking",
+      "question": "When does North Branch close today?",
+      "captions": [
+        "One notice, two parts: South Branch only / Closing at six today.",
+        "Search finds only “Closing at six today.”",
+        "The missing branch name can lead to a wrong answer."
+      ],
+      "takeaway": "Keep the branch name with each passage.",
+      "explain": "Search tools often index short passages separately. They retrieve candidates, rank them for the question and send a few to the model. Separating a condition from its conclusion can leave the most relevant sentence incomplete.",
+      "example": "Page one says “South Branch only, inventory on December 12.” Page two says “Closing at six today.” A North Branch customer's question matches the second page. Sending only that page could transfer a time to the wrong branch.",
+      "limit": "Attach branch, date and document ID to every passage. Filter by applicability before ranking. If the correct branch lacks a verified notice, say so. Neighboring text can restore context but takes more space.",
+      "work": "Inspect the retrieved passages first. Missing evidence calls for checking the collection and search. If the right material was available, check how the answer used it.",
+      "industry": "How can the right document lead to an outdated answer?"
+    }
+  },
+  "H2": {
+    "id": "H2",
+    "refs": [
+      "08",
+      "15",
+      "T17",
+      "T18"
+    ],
+    "zh": {
+      "title": "任务规划与执行反馈",
+      "question": "刚查到还有一本，怎么又没了？",
+      "captions": [
+        "查询时有货",
+        "提交前，最后一本被别人买走",
+        "预订失败，先问顾客能否换店"
+      ],
+      "takeaway": "看实际结果，再决定下一步。",
+      "explain": "任务规划可以先列出“查门店、查库存、提交预订、确认记录”。真正执行时，每一步都可能改变下一步。程序要保留顾客允许的范围和已经确认的结果，不能把计划当成现实。",
+      "example": "14:00 查到南店有一本。14:01 另一位顾客买走了。14:02 预订系统明确回复“缺货”。助手可以告诉顾客北店还有书，先问能否换店。顾客只同意在南店取书，就到此为止。",
+      "limit": "如果第二步只收到超时，不能当作明确缺货。先查原申请是否成功，再决定是否重试。假设本店允许补查一次，仍不明就转给店员，避免不断下单。",
+      "work": "让编程助手修复网站时，也需要规定能改哪些文件、检查怎样才算通过、何时停下来请人决定。自动化的范围要落在软件实际能执行的限制上。",
+      "industry": "GitHub 能让助手接手哪一步？"
+    },
+    "en": {
+      "title": "Planning and feedback",
+      "question": "How did the last copy disappear?",
+      "captions": [
+        "The stock check finds one copy.",
+        "Another reader buys it before the hold goes through.",
+        "The hold fails. Ask before switching stores."
+      ],
+      "takeaway": "Plan the next step from the actual result.",
+      "explain": "A plan might say select a branch, check stock, submit a hold and verify the record. Each result can change the next action. The system needs to retain the user's limits and confirmed outcomes separately from the plan.",
+      "example": "At 2:00 PM South has one copy. Another shopper buys it at 2:01. At 2:02 the store explicitly rejects the hold as out of stock. The assistant can suggest North and ask permission. If the reader accepts South only, stop.",
+      "limit": "A timeout leaves the outcome unknown. Look up the original request before retrying. In this example the shop permits one extra lookup and then hands the case to a clerk.",
+      "work": "A coding assistant also needs a scope for files, checks for success and a stopping point for human review. Software should enforce those limits.",
+      "industry": "Which step can GitHub hand to a coding agent?"
+    }
+  },
+  "I2": {
+    "id": "I2",
+    "refs": [
+      "M5",
+      "T10",
+      "09"
+    ],
+    "zh": {
+      "title": "强化学习与长期回报",
+      "question": "仓库小车为什么愿意绕路？",
+      "captions": [
+        "近路行驶 2 分钟，排队 6 分钟",
+        "远路行驶 5 分钟，不用排队"
+      ],
+      "takeaway": "只看第一步，可能错过更快的路线。",
+      "explain": "小车每走一步会得到一个反馈。为了让它学会节省时间，可以在模拟里规定每用一分钟扣 1 分。把沿途的分数加起来，就能评价整条路线的回报。分数越高越好，负数越接近零越好。",
+      "example": "近路开 2 分钟，排队 6 分钟，共得 −8 分。远路开 5 分钟，没有排队，得 −5 分。若近路只有一半时候排 6 分钟，另一半完全不排，平均就要 2 + 0.5 × 6 = 5 分钟，两条路的平均时间相同。",
+      "limit": "平均相同也可能影响选择。急单不希望偶尔等 8 分钟。这里把每分钟看得一样重。若给较远的将来打折，策略就可能更偏好眼前省时的行动。",
+      "work": "不知道拥堵概率时，小车要在模拟中尝试不同路线，逐步估计哪种选择更好。若路网和等待时间完全已知，直接做路线规划就可以。",
+      "industry": "机器人能先在模拟仓库里练习吗？"
+    },
+    "en": {
+      "title": "Reinforcement learning and future rewards",
+      "question": "Why would a cart take the long way?",
+      "captions": [
+        "Short route: 2 minutes driving, 6 waiting.",
+        "Long route: 5 minutes driving, no queue."
+      ],
+      "takeaway": "Look beyond the first move to compare outcomes.",
+      "explain": "A simulator charges one negative point per minute. Adding rewards along a trip gives its return. Higher is better, so a less negative result wins.",
+      "example": "The shortcut takes two minutes of driving plus six in line, earning −8. The detour takes five with no queue, earning −5. If a six-minute wait happens only half the time and otherwise there is no wait, the shortcut averages 2 + 0.5 × 6 = 5 minutes. The routes now tie on average.",
+      "limit": "An urgent delivery might still avoid the risk of eight minutes. Our example weights every minute equally. Discounting later rewards can favor a smaller immediate cost.",
+      "work": "Unknown queues give the simulated cart a reason to explore and learn. When all travel and waiting times are known, direct route planning may suffice.",
+      "industry": "Can robots practice in simulation?"
+    }
+  },
+  "J2": {
+    "id": "J2",
+    "refs": [
+      "T19",
+      "14",
+      "10"
+    ],
+    "zh": {
+      "title": "概率与模型校准",
+      "question": "AI 说八成可能破损，可信吗？",
+      "captions": [
+        "挑出 50 件都被预测为八成风险的包裹",
+        "实际有 30 件破损，占六成"
+      ],
+      "takeaway": "这一批估高了，还要看更多样本。",
+      "explain": "校准要问的是，许多次被模型判断为差不多概率的事件，最后实际发生了多少次。某个包裹最终只有坏或没坏两种结果，不能单凭这一次就判断“八成”估得准不准。",
+      "example": "把同一批次、条件相近、预测破损概率都是 80% 的 50 件包裹挑出来。按预测大约会坏 40 件，实际核验坏了 30 件。实际比例 30 ÷ 50 = 60%，比预测低 20 个百分点。",
+      "limit": "若另一组预测 40% 的包裹实际坏了 20%，高分组仍比低分组更危险。模型能把风险排出高低，报出的数字却都偏高。需要更多样本、不同时间段和独立核验，不能看到一次偏差就永久减去 20 个百分点。",
+      "work": "店长还得从放行的包裹里抽查一批，才知道低分的包裹有多少真的受损。OpenAI 也比较过测试题与实际任务的表现。那项研究看的是模型遇到警示时怎么做，和这里的破损概率是两种指标。",
+      "industry": "实验室里的成绩，能代表实际使用效果吗？"
+    },
+    "en": {
+      "title": "Probability calibration",
+      "question": "How reliable is an 80% risk estimate?",
+      "captions": [
+        "50 parcels each get an 80% damage estimate.",
+        "30 are damaged. That's 60% of the group."
+      ],
+      "takeaway": "Risk looks overstated here. Check more groups.",
+      "explain": "Calibration asks how often events happen among many cases given similar probabilities. A single parcel ends up damaged or intact. One outcome cannot settle whether an 80% estimate was reasonable.",
+      "example": "Take 50 comparable parcels each assigned an 80% damage probability. That implies 40 expected damaged parcels. Inspection finds 30. The observed share is 30/50 = 60%, twenty percentage points below the forecast.",
+      "limit": "Suppose another group predicted at 40% has 20% damage. The higher group still has greater risk. Ranking works even though both probabilities overstate the observed rates. Check more samples and time periods before adjusting anything.",
+      "work": "Check some parcels that passed inspection, too. Otherwise the lower risk groups remain unverified. OpenAI compared evaluations with real tasks for a different measure, how models respond to warnings. That study does not measure parcel risk.",
+      "industry": "Do evaluation results match real use?"
+    }
+  },
+  "K2": {
+    "id": "K2",
+    "refs": [
+      "T20",
+      "T21",
+      "05",
+      "11"
+    ],
+    "zh": {
+      "title": "模型推理与等待时间",
+      "question": "AI 还没开始回答，时间花在哪儿？",
+      "captions": [
+        "先排队，等服务器空出来",
+        "再读问题和附带的材料",
+        "写出第一段后，继续逐步生成"
+      ],
+      "takeaway": "开始回答和全部写完，要分开计时。",
+      "explain": "从你点发送到屏幕出现第一小段文字，包含网络传输、排队、处理输入、生成第一个词元和回传。此后模型继续逐步生成。记录第一个词元到达的时间和整段回答结束的时间，能分清慢在哪里。",
+      "example": "为方便计算，先忽略网络耗时。第一次排队 0.3 秒，处理书名 0.2 秒，生成首个词元用 0.1 秒，合计 0.6 秒。再生成 20 个词元，每个 0.05 秒，全部完成要 1.6 秒。若附上整本目录，处理输入改为 1.2 秒，其他不变，开始要 1.6 秒，结束要 2.6 秒。",
+      "limit": "生成后文时，系统可以保存前文算出的键和值，减少重复计算。这种缓存也会占用显存。用户多、输入长时，要在保留多少内容和能同时服务多少人之间取舍。",
+      "work": "选客服工具时，在相近的负载下分别测短问、长文和长回答。用一个平均数，很难区分服务器忙和文档太长。",
+      "industry": "换个模型，怎么知道顾客能少等多久？"
+    },
+    "en": {
+      "title": "AI response time",
+      "question": "Why the wait before the first word?",
+      "captions": [
+        "First, the request waits in a queue.",
+        "The model processes the question and documents.",
+        "After the first words, more tokens follow."
+      ],
+      "takeaway": "Measure time to start and time to finish separately.",
+      "explain": "Time to the first visible token includes network trips, queuing, processing the input and producing the first token. Subsequent tokens follow. Record first arrival and completion separately to see where delays occur.",
+      "example": "Ignore network delay. Queue for 0.3 seconds, process a title in 0.2 and generate the first token in 0.1. The first token arrives after 0.6 seconds. Twenty more at 0.05 each bring the total to 1.6. A catalog raises input processing to 1.2. With everything else fixed, the first token arrives at 1.6 and the last at 2.6 seconds.",
+      "limit": "Saving keys and values for earlier tokens reduces repeated computation but occupies memory. Larger caches can limit how many requests fit at once.",
+      "work": "Compare short questions, long documents and long answers under similar traffic. One average can hide both busy servers and long inputs.",
+      "industry": "Will switching models cut the wait?"
+    }
+  },
+  "L2": {
+    "id": "L2",
+    "refs": [
+      "12",
+      "18"
+    ],
+    "zh": {
+      "title": "AI 与岗位分工",
+      "question": "文案早写完两天，活动能早发布吗？",
+      "captions": [
+        "原来周四写完，周五审批",
+        "用 AI 后周二写完，仍要等到周五"
+      ],
+      "takeaway": "省下了写作时间，发布日期却没变。",
+      "explain": "读书会公告要查场地、拟文案、核日期、等店长批准、再发给会员。AI 改变了写作这一步。顾客什么时候能读到公告，还取决于其余步骤有没有变。",
+      "example": "假设周一开始，原来周四交稿，周五审批发布。现在周二交稿，仍在周五审批。交稿提前两天，发布日期没变。若起草从 120 分钟缩到 35 分钟，核对从 15 分钟增到 40 分钟，合计从 135 分钟降到 75 分钟，净省 60 分钟。",
+      "limit": "空出一小时，可以用来联系讲者或回复读者。如果员工按月领固定工资，当月现金支出可能没有减少。若提前发布才是目标，要检查审批安排和材料齐不齐。",
+      "work": "Anthropic 访谈了 58 家美国客户企业。有人提到，代码写得快了，审核却跟不上。想知道自己的团队省了多少时间，可以把起草、返工、等待和实际交付分开记。",
+      "industry": "代码写得更快，工作又卡在了哪里？"
+    },
+    "en": {
+      "title": "AI and the division of work",
+      "question": "Does a faster draft mean an earlier launch?",
+      "captions": [
+        "Before: drafted Thursday, approved Friday.",
+        "With AI: drafted Tuesday, still approved Friday."
+      ],
+      "takeaway": "Writing took less time. The launch date stayed the same.",
+      "explain": "A book event requires a venue check, a draft, date verification, approval and publication. AI changes drafting. When readers see the notice depends on all the other steps too.",
+      "example": "Start on Monday. Previously the draft was ready Thursday and approved Friday. With AI it is ready Tuesday but still approved Friday. Drafting falls from 120 to 35 minutes. Checking rises from 15 to 40. Total work falls from 135 to 75 minutes, saving one hour without moving publication.",
+      "limit": "The hour could go to speakers or customers. Fixed monthly payroll may stay the same. To publish sooner, check approval schedules and whether all required information is ready.",
+      "work": "Anthropic interviewed people at 58 US client organizations. Some described reviews falling behind as coding sped up. In your own team, track drafting, rework, waiting and what actually ships.",
+      "industry": "What slowed teams down after coding sped up?"
+    }
+  }
+}

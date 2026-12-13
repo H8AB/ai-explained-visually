@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books. 
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure. 
+Scene direction (not for printing): A bookseller compares two sales charts. One jagged vermilion line through every data point, second smooth teal rising trend through scattered dots. Then fresh receipt and error magnifier. No chart axes text.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear Heiti, include any given Latin terms precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: 预测误差与过拟合
+Question: 上周全猜对，下周也准吗？
+Caption 1: 模型甲记住了上周每天的起伏
+Caption 2: 模型乙只学到销量在缓慢上升
+Caption 3: 遇到新数据，甲反而错得更多
+Takeaway: 用没见过的数据检验预测。
+Disclosure: 虚构书店 · 教学示例

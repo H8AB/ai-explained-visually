@@ -1,0 +1,5 @@
+Chrome 1360px, 2 indexes, 72 lessons, 6 controls, search/zoom/language state/open original OK
+Chrome 390px, 2 indexes, 72 lessons, 6 controls, search/zoom/language state/open original OK
+No JavaScript, 320px, index links, G0 content zh/en and primary sources OK
+HTTP J1 Chinese PNG download OK
+Review dates, 2026-12-28 simulation, 5 reminders, E1 flagged and J0 unchanged OK

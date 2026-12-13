@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books. 
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure. 
+Scene direction (not for printing): Three rows of genuinely different explanatory illustrations: book cover pixelation, audio waveform with a clear gap, filmstrip showing a page flip between captures. No legible cover words.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear Heiti, include any given Latin terms precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: 图像像素、声音与视频帧
+Question: AI 会漏掉什么细节？
+Caption 1: 图片缩得太小，书名变模糊
+Caption 2: 录音中断，漏掉一个“不”字
+Caption 3: 视频抽帧太少，错过翻页瞬间
+Takeaway: 输入已经缺失的内容，只能猜测。
+Disclosure: 虚构书店 · 教学示例

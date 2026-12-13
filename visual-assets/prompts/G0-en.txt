@@ -1,0 +1,19 @@
+Original teaching poster, 2:3 portrait. Rich, precise illustration for an adult general audience in the style of a beautifully printed editorial science magazine. Cream paper, deep ink navy typography, saturated vermilion and turquoise accent inks, fine screenprint texture, confident clean linework, strong visual hierarchy. A distinctive corner bookshop under a striped vermilion awning, noon light, large window with books, staff preparing for inventory, a curious adult reader with a smartphone, a tiny ginger cat. One composition, a vivid visual story with large legible type. No robots, generic AI imagery, faux UI, decorative lettering, logos, numbers on clocks, watermarks or filler. Every visible word and number must come from the supplied text, ONCE only per specified occurrence. No text on book spines, walls or shop signs. Safe margin on all sides. Do not crop the text. 
+Layout: top big bold title and curious reader's question above an eye-catching cutaway bookshop scene, illustrating the question. Middle: TWO distinct horizontal illustrated sequences stacked vertically, each read LEFT TO RIGHT. Each sequence has a numbered section heading, source paper document at left, a horizontal clear rightward arrow labeled with the action in the center, and a crisp speech bubble with one answer on the right from a phone. The first row is colored vermilion for the misleading answer. The second is teal for the corrected answer; draw BOTH the regular hours paper behind and the special notice in front in that second row, with a magnifying glass showing attention to the special notice. No crossing or upward arrows. At bottom an important self-contained takeaway, little cat and small but clear disclosure. Keep any question and answer labels exactly as provided, no extra labels. Do not print the instruction keys, quotation marks or symbols used to delimit the text.
+English typography, high fidelity bold sans serif. Exact visible copy:
+Title: Retrieval-Augmented Generation
+Subtitle: RAG
+Reader question: When does the bookstore close tonight?
+First row heading: ① Only regular hours found
+Document: Regular hours
+Document line: Daily until 9 PM
+Arrow label: Generate
+Speech: We close at 9 PM tonight.
+Second row heading: ② Today's notice also found
+Front document: Inventory today
+Document line: Closing early at 6 PM
+Arrow label: Check the date
+Speech: We close at 6 PM tonight.
+Bottom takeaway in two lines: Retrieve first, then generate.
+Even a cited answer can be wrong if it misses today's exception.
+Disclosure: Fictional bookstore · Teaching example

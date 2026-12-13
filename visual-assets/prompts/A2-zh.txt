@@ -1,0 +1,10 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books. 
+Show the exact large headline and question at the top then a sequence of 2 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure. 
+Scene direction (not for printing): A delivery cyclist en route to bookstore. Show contrasting open street and narrow shortcut. Then shortcut with barrier and physical detour. No invented map labels, symbols or times.
+ALL visible text must use exactly the copy below, in natural Simplified Chinese in clear Heiti, include any given Latin terms precisely. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: 搜索与路线规划
+Question: 看起来更近的路，真的更快吗？
+Caption 1: 走小巷要 5 分钟，走大街要 8 分钟
+Caption 2: 小巷封路，绕行多花 6 分钟
+Takeaway: 现在走大街更快，出发前要重算。
+Disclosure: 虚构书店 · 教学示例

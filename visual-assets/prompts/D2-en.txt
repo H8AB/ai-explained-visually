@@ -1,0 +1,11 @@
+Create a single, original, beautifully illustrated science education POSTER. Portrait 2:3 aspect, edge to edge, generous safe margins. A series set at a cozy modern corner bookstore with a striped red awning and a little ginger cat. Editorial illustration for adults. Fine vintage printed paper grain, warm cream, dark midnight navy ink outlines and headline, saturated vermilion and teal. Clear, confident large bold typesetting. A gorgeous lively hand-drawn story with precise everyday objects. No generic humanoid AI, logos, watermarks, decorative text, extra numerals, or text on books. 
+Show the exact large headline and question at the top then a sequence of 3 illustrated beats stacked top to bottom. Give each beat its own big meaningful illustration, with one highly readable caption, integrated in a single composition. Use the action in the drawings to teach the causal process. End with a clear bold takeaway ribbon plus small disclosure. 
+Scene direction (not for printing): A shop demand model with an editorial drawing of a small neural network. First row forward signals toward the right. Middle compares prediction with target using simple illustrated paper slips. Last row gradients travel left back through connections. Do not add equations, extra numbers or units.
+ALL visible text must use exactly the copy below, in English in bold clean sans serif. Print each phrase once only, with no field names, no translation, no added numbered labels. Verify the numbers. Do not invent any other text.
+Headline: Loss and backpropagation
+Question: How does a model know what to change?
+Caption 1: Forward pass: prediction 2, target 4
+Caption 2: Loss: half the squared error is 2.
+Caption 3: Backward pass: find each weight's effect on loss.
+Takeaway: Update the weights using gradients. Repeat.
+Disclosure: Fictional bookstore · Teaching example
